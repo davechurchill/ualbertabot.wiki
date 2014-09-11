@@ -9,7 +9,8 @@ UAlbertaBot contains a mix of dynamic artificial intelligence systems and script
 [![](http://img.youtube.com/vi/-8IycRLEBok/0.jpg)](http://www.youtube.com/watch?v=-8IycRLEBok)
 
 ### Combat Scenario Decisions (Real-time Simulation)
-  * All battles UAlbertaBot encounters are first run through our [AdversarialSearch combat simulation system]. If the outcome of this simulation is positive we continue toward the enmy base. If the outcome is negative, we retreat toward our own base.
+
+  * All battles UAlbertaBot encounters are first run through our [SparCraft](SparCraft) combat simulation system. If the outcome of this simulation is positive we continue toward the enmy base. If the outcome is negative, we retreat toward our own base.
   * Details of the this method can be found in our 2012 AIIDE paper: [Fast Heuristic Search for RTS Game Combat Scenarios](http://scholar.google.com/citations?view_op=view_citation&hl=en&user=teRseTgAAAAJ&citation_for_view=teRseTgAAAAJ:olpn-zPbct0C)
 
 
