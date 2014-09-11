@@ -1,5 +1,3 @@
-### UAlbertaBot Design & Architecture =
-
 ![Design of UAlbertaBot](images/ualbertabot.png)
 
 ### Logic Flow
