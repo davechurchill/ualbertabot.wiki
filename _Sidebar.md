@@ -4,7 +4,7 @@
 * [Design and Architecture](Design-and-Architecture)
 * [Artificial Intelligence](Artificial-Intelligence)
 
-## SparCraft
+### SparCraft
 
 * [Introduction](Temp)
 * [Installation Instructions](Temp)
