@@ -15,4 +15,4 @@ Author:  [David Churchill](http://webdocs.cs.ualberta.ca/~cdavid/) (dave.churchi
 * [How to Modify Path Finding]()
 
 
-<wiki:video url="https://www.youtube.com/watch?v=jYzSffdvvwo"/>
+[![UAlbertaBot](http://img.youtube.com/vi/RRZ4Y5iuZsc/0.jpg)](http://www.youtube.com/watch?v=RRZ4Y5iuZsc)
