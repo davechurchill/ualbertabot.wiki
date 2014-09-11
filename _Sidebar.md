@@ -12,6 +12,4 @@
 * [Artificial Intelligence](Temp)
 * [Academic Publications](Temp)
 
-Here is a video of a sample SparCraft experiment playing [ArtificialIntelligence AlphaBeta vs. UCT] for battles of size 32 vs. 32 units:
-
-[![](http://img.youtube.com/vi/Xpjp0sm2reE/0.jpg)](http://www.youtube.com/watch?v=Xpjp0sm2reE)
+### BOSS - Build Order Search
