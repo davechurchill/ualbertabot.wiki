@@ -2,15 +2,19 @@
 
 Author:  David Churchill (dave.churchill@gmail.com)
 
-### How to Setup and Compile:
+## UAlbertaBot
 
-Create Windows Environment Variables As Follows:
-* BWAPI_DIR - Location of BWAPI libraries
-* BOOST_DIR - Location of BOOST 1.47 libraries (or higher)
+  * == [Instructions How to Download, Compile & Run] ==
+  * == [Design Bot Structure and Design] ==
+  * == [ArtificialIntelligence Artificial Intelligence Systems used in UAlbertaBot] ==
+  * [AIIDE StarCraft AI Competition](http://webdocs.cs.ualberta.ca/~cdavid/starcraftaicomp/) 
 
-Visual Studio Compilation:
+## How to Modify & Create Your Own Bot =
 
-1. Open UAlbertaBot/VisualStudio/UAlbertaBot.sln Visual Studio 2013
-2. Ensure 'Platform Toolset' for each project is 'v90' or '2008' (choose not to upgrade project)
-3. Select 'Release' build mode
-4. Compile Project 'UAlbertaBot'
+  * == [BuildOrders How to modify build orders & production] ==
+  * == [CombatMicro How to modify combat logic and unit micromanagement] ==
+  * == [Workers How to modify worker jobs and allocation] ==
+  * == [PathFinding How to modify path finding] ==
+
+
+<wiki:video url="https://www.youtube.com/watch?v=jYzSffdvvwo"/>
