@@ -3,7 +3,7 @@ Author:  [David Churchill](http://webdocs.cs.ualberta.ca/~cdavid/) (dave.churchi
 ### UAlbertaBot
 
 * [How to Download, Compile & Run](Installation-Instructions)
-* [Bot Structure and Design](Structure-And-Design)
+* [Bot Design and Architecture](Design-and-Architecture)
 * [Artificial Intelligence Systems used in UAlbertaBot](Artificial-Intelligence)
 * [AIIDE StarCraft AI Competition](http://webdocs.cs.ualberta.ca/~cdavid/starcraftaicomp/) 
 
