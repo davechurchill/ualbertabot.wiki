@@ -12,3 +12,10 @@
 
 # SparCraft
 
+* [Introduction](Temp)
+* [Installation Instructions](Temp)
+* [Standalone Executable](Temp)
+* [Artificial Intelligence](Temp)
+* [Academic Publications](Temp)
+
+# BOSS
