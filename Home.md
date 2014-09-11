@@ -14,6 +14,8 @@ Author:  [David Churchill](http://webdocs.cs.ualberta.ca/~cdavid/) (dave.churchi
 * [How to Modify Worker Jobs and Allocation]()
 * [How to Modify Path Finding]()
 
-### UAlbertaBot Feature Overview (Click to Play Video)
+### UAlbertaBot Features 
+
+(Click to Play Video)
 
 [![UAlbertaBot](http://img.youtube.com/vi/RRZ4Y5iuZsc/0.jpg)](http://www.youtube.com/watch?v=RRZ4Y5iuZsc)
