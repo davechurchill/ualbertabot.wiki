@@ -1,4 +1,4 @@
-# How to Download, Compile & Run the bot
+# Installation Instructions
 
 ## Download
 
