@@ -3,6 +3,7 @@
 * [Installation Instructions](Installation-Instructions)
 * [Design and Architecture](Design-and-Architecture)
 * [Artificial Intelligence](Artificial-Intelligence)
+* [AIIDE StarCraft AI Competition](http://webdocs.cs.ualberta.ca/~cdavid/starcraftaicomp/)
 
 ### SparCraft
 
