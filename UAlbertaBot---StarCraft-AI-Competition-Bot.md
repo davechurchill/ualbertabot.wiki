@@ -1,6 +1,4 @@
-## UAlbertaBot - StarCraft AI Competition Bot
-
-Author:  David Churchill (dave.churchill@gmail.com)
+Author:  [David Churchill](http://webdocs.cs.ualberta.ca/~cdavid/) (dave.churchill@gmail.com)
 
 ### UAlbertaBot
 
