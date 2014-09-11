@@ -1,3 +1,5 @@
+### Class Hierarchy
+
 ![Design of UAlbertaBot](images/ualbertabot.png)
 
 ### Logic Flow
