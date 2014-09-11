@@ -1,3 +1,3 @@
-### What
+### UAlbertaBot
 
-* Thing
+* [Installation Instructions](Installation-Instructions)
