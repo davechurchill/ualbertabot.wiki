@@ -4,7 +4,7 @@ Author:  David Churchill (dave.churchill@gmail.com)
 
 ## UAlbertaBot
 
-  * == [Instructions How to Download, Compile & Run] ==
+* [How to Download, Compile & Run](Installation-Instructions)
   * == [Design Bot Structure and Design] ==
   * == [ArtificialIntelligence Artificial Intelligence Systems used in UAlbertaBot] ==
   * [AIIDE StarCraft AI Competition](http://webdocs.cs.ualberta.ca/~cdavid/starcraftaicomp/) 
