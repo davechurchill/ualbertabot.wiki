@@ -1,6 +1,6 @@
 Author:  [David Churchill](http://webdocs.cs.ualberta.ca/~cdavid/) (dave.churchill@gmail.com)
 
-### UAlbertaBot
+# UAlbertaBot
 
 * [How to Download, Compile & Run](Installation-Instructions)
 * [Bot Design and Architecture](Design-and-Architecture)
@@ -17,3 +17,6 @@ Author:  [David Churchill](http://webdocs.cs.ualberta.ca/~cdavid/) (dave.churchi
 ### UAlbertaBot Feature Video
 
 [![UAlbertaBot](http://img.youtube.com/vi/RRZ4Y5iuZsc/0.jpg)](http://www.youtube.com/watch?v=RRZ4Y5iuZsc)
+
+# SparCraft
+
