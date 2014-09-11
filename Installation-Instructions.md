@@ -14,7 +14,7 @@ List of Prerequisites for Bot Compiling:
 
 The UAlbertaBot project files use Windows Environment Variables to point to their required libraries.
 
-![Environment Variables](images/project.jpg)
+![Visual Studio Project Settings](images/project.jpg)
 
 List of Required Windows System Environment Variables:
 * BWAPI_DIR - BWAPI 3.7.4 root directory
@@ -22,7 +22,7 @@ List of Required Windows System Environment Variables:
 
 To edit these in Windows 7 right click "My Computer" > Properties > Advanced System Settings > Environment Variables:
 
-![](http://webdocs.cs.ualberta.ca/~cdavid/starcraftaicomp/environment.jpg)
+![Environment Variables](images/environment.jpg)
 
 NOTE: These variables **CANNOT CONTAIN SPACES**! (Visual Studio limitation)
 
