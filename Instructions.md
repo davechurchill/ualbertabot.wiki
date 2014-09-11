@@ -1,0 +1,45 @@
+# How to Download, Compile & Run the bot
+
+## Download
+
+* To download the source code, simply clone the repo to Desktop
+
+## Prerequisites
+
+UAlbertaBot is currently being maintained using Visual Studio 2013. Any version of Visual Studio can be used to compile the source, however the only VS Project files I will be actively maintaining are in VS 2013.
+
+List of Prerequisites for Bot Compiling:
+  * [Visual Studio 2013](http://www.microsoft.com/visualstudio/11/en-us) (to open project files)
+  * [Visual Studio 2010](http://www.microsoft.com/visualstudio/eng/downloads) OR [Windows SDK v7.1](http://www.microsoft.com/en-us/download/details.aspx?id=8279) (required for VS2013 to get v90 support)
+  * [BWAPI 3.7.4](http://code.google.com/p/bwapi/)
+  * [BOOST 1.47.0](http://www.boost.org/) (or higher)
+
+The UAlbertaBot project files use Windows Environment Variables to point to their required libraries.
+
+![Environment Variables](http://webdocs.cs.ualberta.ca/~cdavid/starcraftaicomp/project.jpg)
+
+List of Required Windows System Environment Variables:
+* BWAPI_DIR - BWAPI 3.7.4 root directory
+* BOOST_DIR - BOOST root directory
+
+To edit these in Windows 7 right click "My Computer" > Properties > Advanced System Settings > Environment Variables:
+
+![](http://webdocs.cs.ualberta.ca/~cdavid/starcraftaicomp/environment.jpg)
+
+NOTE: These variables **CANNOT CONTAIN SPACES**! (Visual Studio limitation)
+
+## How to compile
+
+1. Open `UAlbertaBot/VisualStudio/UAlbertaBot.sln` in Visual Studio 2013
+2. If prompted, choose not to upgrade the projects (bwapi requires v90)
+3. Select Release mode 
+4. Ensure that the "Configuration Properties" > "General" > "Platform Toolset" for all projects is set to "v90"
+5. Build the UAlbertaBot project (all projects will be built)
+6. Compiled .dll will go to the UAlbertaBot/bin directory
+
+## How to run
+
+1. Install the [BWAPI tools and libraries](http://code.google.com/p/bwapi/wiki/UsingBWAPI)
+2. Run Chaoslauncher.exe (obtained from BWAPI project) 
+3. Modify Chaoslauncher config to point to the compiled UAlbertaBot.dll
+4. Run StarCraft using Chaoslauncher
