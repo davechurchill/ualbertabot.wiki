@@ -1,10 +1,8 @@
-# Installation Instructions
-
-## Download
+### Download
 
 * To download the source code, simply clone the repo to Desktop
 
-## Prerequisites
+### Prerequisites
 
 UAlbertaBot is currently being maintained using Visual Studio 2013. Any version of Visual Studio can be used to compile the source, however the only VS Project files I will be actively maintaining are in VS 2013.
 
@@ -28,7 +26,7 @@ To edit these in Windows 7 right click "My Computer" > Properties > Advanced Sys
 
 NOTE: These variables **CANNOT CONTAIN SPACES**! (Visual Studio limitation)
 
-## How to compile
+### How to compile
 
 1. Open `UAlbertaBot/VisualStudio/UAlbertaBot.sln` in Visual Studio 2013
 2. If prompted, choose not to upgrade the projects (bwapi requires v90)
@@ -37,7 +35,7 @@ NOTE: These variables **CANNOT CONTAIN SPACES**! (Visual Studio limitation)
 5. Build the UAlbertaBot project (all projects will be built)
 6. Compiled .dll will go to the UAlbertaBot/bin directory
 
-## How to run
+### How to run
 
 1. Install the [BWAPI tools and libraries](http://code.google.com/p/bwapi/wiki/UsingBWAPI)
 2. Run Chaoslauncher.exe (obtained from BWAPI project) 
