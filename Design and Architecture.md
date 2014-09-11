@@ -1,6 +1,6 @@
 ### UAlbertaBot Design & Architecture =
 
-![Design of UAlbertaBot](http://webdocs.cs.ualberta.ca/~cdavid/ualbertabot.png)
+![Design of UAlbertaBot](images/ualbertabot.png)
 
 ### Logic Flow
 
