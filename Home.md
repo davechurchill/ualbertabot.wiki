@@ -11,10 +11,10 @@ Author:  David Churchill (dave.churchill@gmail.com)
 
 ## How to Modify & Create Your Own Bot =
 
-* [How to modify build orders & production]()
-* [How to modify combat logic and unit micromanagement]()
-* [How to modify worker jobs and allocation]()
-* [How to modify path finding]()
+* [How to Modify Build Orders & Unit Production]()
+* [How to Modify Combat Logic and Unit Micromanagement]()
+* [How to Modify Worker Jobs and Allocation]()
+* [How to Modify Path Finding]()
 
 
 <wiki:video url="https://www.youtube.com/watch?v=jYzSffdvvwo"/>
