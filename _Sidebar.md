@@ -6,10 +6,10 @@
 * [AIIDE StarCraft AI Competition](http://webdocs.cs.ualberta.ca/~cdavid/starcraftaicomp/)
 
 **How to Modify**
-* [Build Orders & Unit Production]()
-* [Unit Micro]()
-* [Worker Allocation]()
-* [Path Finding]()
+* [HowTo: Build Orders]()
+* [HowTo: Unit Micro]()
+* [HowTo: Worker Allocation]()
+* [HowTo: Path Finding]()
 
 ### SparCraft
 
