@@ -15,7 +15,7 @@ To use SparCraft, you must include its headers. Make sure your project includes 
 To compile SparCraft as a standalone Windows exe, you must have the following:
 
   * [Visual Studio 2012](http://msdn.microsoft.com/en-ca/vstudio) (or 2013)
-  * BWAPI 3.7.4
+  * [BWAPI 3.7.4](https://code.google.com/p/bwapi/downloads/detail?name=BWAPI%203.7.4.7z&can=2&q=)
   * [Required Compilation Libraries](SparCraft-Required-Libraries)
 
 Compiling SparCraft for use in a BWAPI bot requires the full BWAPI library, you cannot link to the included [bwapidata bwapidata] project.
