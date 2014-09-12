@@ -6,7 +6,7 @@
   * [Build Orders](UAlbertaBot-Build-Orders)
   * [Unit Micro](UAlbertaBot-Unit-Micro)
   * [Worker Allocation](UAlbertaBot-Worker-Allocation)
-  * [Path Finding]()
+  * [Path Finding](UAlbertaBot-Path-Finding)
 
 
 ### SparCraft
