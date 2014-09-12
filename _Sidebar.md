@@ -2,11 +2,12 @@
 * [Home](Home)
 * [Installation Instructions](Installation-Instructions)
 * [Design and Architecture](Design-and-Architecture)
+  * [Build Orders]()
+  * [Unit Micro]()
+  * [Worker Allocation]()
+* [Path Finding]()
 * [Artificial Intelligence](Artificial-Intelligence)
-* [**HowTo**: Build Orders]()
-* [HowTo: Unit Micro]()
-* [HowTo: Worker Allocation]()
-* [HowTo: Path Finding]()
+
 
 ### SparCraft
 
