@@ -7,8 +7,8 @@
 
 **How to Modify**
 * [Build Orders & Unit Production]()
-* [Combat Logic and Unit Micromanagement]()
-* [Worker Jobs and Allocation]()
+* [Unit Micro]()
+* [Worker Allocation]()
 * [Path Finding]()
 
 ### SparCraft
