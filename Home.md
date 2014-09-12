@@ -1,5 +1,5 @@
 # UAlbertaBot
-* [How to Download, Compile & Run](Installation-Instructions)
+* [Installation & Compilation Instructions](Installation-Instructions)
 * [Artificial Intelligence Systems used in UAlbertaBot](Artificial-Intelligence)
 * [Bot Design and Architecture](Design-and-Architecture)
   * [How to Modify Build Orders & Unit Production](UAlbertaBot-Build-Orders)
