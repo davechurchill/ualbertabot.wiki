@@ -8,7 +8,7 @@ All unit production in UAlbertaBot is handled by the `ProductionManager` class
     * These build orders are listed in the `OpeningBuildOrders` class
     * These opening book build orders will occur in entirety until an event happens which triggers a new build order to be searched
 
-Here is the control flow for `ProductionManager.update()` which is called every frame:
+The control flow for `ProductionManager.update()` which is called every frame:
 
   * If an event occurs which triggers a new build order (events listed below)
     * Clear the current build order
