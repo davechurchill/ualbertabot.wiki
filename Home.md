@@ -16,6 +16,9 @@ SparCraft is an open source StarCraft combat simulation package for Windows and 
 
   * [Introduction](SparCraft-Introduction)
   * [How to Download, Compile & Run] (SparCraft-Installation-Instructions)
+    * [Compiling in Windows as part of a BWAPI StarCraft bot]
+    * [Compiling in Windows as a standalone executable]
+    * [Compiling in Linux as a standalone executable]
   * [Run Experiments Now - Standalone Windows Executable](SparCraft-Standalone-Executable)
   * [Artificial Intelligence Methods in SparCraft](SparCraft-Artificial-Intelligence)
   * [Simple SparCraft Coding Tutorial](SparCraft-Tutorial)
