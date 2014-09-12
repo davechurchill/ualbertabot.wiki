@@ -12,7 +12,7 @@ Workers in UAlbertaBot can have one of the following `WorkerJob` assignments:
   * Scout - Scouting the map
   * Default - Default constructor value
 
-All `WorkerJob` are listed in an enum, and once assigned are stored in a `std::map` inside `WorkerData`. You can get the status of a worker by calling `WorkerData`'s `getWorkerJob()` or `setWorkerJob()` methods.
+All `WorkerJob`s are listed in an enum, and once assigned are stored in a `std::map` inside `WorkerData`. You can get the status of a worker by calling `WorkerData`'s `getWorkerJob()` or `setWorkerJob()` methods.
 
 ### Worker Assignment
 
