@@ -1,4 +1,5 @@
-### UAlbertaBot
+### [UAlbertaBot](Home)
+
 * [Home](Home)
 * [Installation Instructions](Installation-Instructions)
 * [Artificial Intelligence](Artificial-Intelligence)
