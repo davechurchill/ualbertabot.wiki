@@ -13,10 +13,8 @@ SparCraft works in Linux via the bwapidata library! Linux is actually the easies
     ./SparCraft sample_experiment/sample_exp_linux.txt
 
 
-= Headers =
+### Headers
 
 To use SparCraft, you must include its headers. Make sure your project includes the `SparCraft/source` directory, and from within your program use the following:
 
-{{{
-#include "SparCraft.h"
-}}}
+    #include "SparCraft.h"
