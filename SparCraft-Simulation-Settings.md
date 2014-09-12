@@ -1,5 +1,3 @@
-#summary Description and syntax for simulation settings file
-
 SparCraft can easily be used to run combat simulations without editing a single line of code! The SearchExperiment class parses and runs experiments which are specified in a settings file, which will be explained here. Settings must be entered one per line, with blank lines and lines starting with a `#` (comments) being ignored.
 
 ### Sample Experiment File
