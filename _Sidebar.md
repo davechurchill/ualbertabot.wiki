@@ -20,7 +20,6 @@
   * [Simulation Settings](SparCraft-Simulation-Settings)
 * [Artificial Intelligence](SparCraft-Artificial-Intelligence)
 * [Tutorial & Samples](SparCraft-Tutorial)
-* [Academic Publications](SparCraft-Academic-Publications)
 
 ### BOSS
 
