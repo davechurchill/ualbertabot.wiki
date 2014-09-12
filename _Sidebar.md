@@ -1,12 +1,12 @@
 ### UAlbertaBot
 * [Home](Home)
 * [Installation Instructions](Installation-Instructions)
+* [Artificial Intelligence](Artificial-Intelligence)
 * [Design and Architecture](Design-and-Architecture)
   * [Build Orders]()
   * [Unit Micro]()
   * [Worker Allocation]()
   * [Path Finding]()
-* [Artificial Intelligence](Artificial-Intelligence)
 
 
 ### SparCraft
