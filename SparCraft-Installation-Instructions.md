@@ -8,9 +8,9 @@ SparCraft is a library which is designed to be able to be run as part of a stand
 
 For compilation instructions, please select one of the following:
 
-    * [Compiling in Windows as part of a BWAPI StarCraft bot](SparCraft-Windows-Bot-Compilation)
-    * [Compiling in Windows as a standalone executable](SparCraft-Windows-Standalone-Compilation)
-    * [Compiling in Linux as a standalone executable](SparCraft-Linux-Standalone-Compilation)
+* [Compiling in Windows as part of a BWAPI StarCraft bot](SparCraft-Windows-Bot-Compilation)
+* [Compiling in Windows as a standalone executable](SparCraft-Windows-Standalone-Compilation)
+* [Compiling in Linux as a standalone executable](SparCraft-Linux-Standalone-Compilation)
 
 ### Linking SparCraft
 
