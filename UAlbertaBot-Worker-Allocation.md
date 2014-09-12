@@ -1,8 +1,6 @@
 ### Worker Jobs =
 
-Workers in UAlbertaBot can have one of the following job assignments:
-
-    enum WorkerJob {Minerals, Gas, Build, Combat, Idle, Repair, Move, Scout, Default};
+Workers in UAlbertaBot can have one of the following `WorkerJob` assignments:
 
   * Minerals - Mine minerals from a given mineral patch
   * Gas - Gather gas from a given refinery
