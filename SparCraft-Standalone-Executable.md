@@ -2,7 +2,7 @@
 
 You want StarCraft combat data, but you don't want to code, compile, link, all that boring stuff. No problem! 
 
-### Windows Standalone Executable =
+### Windows Standalone Executable
 
 Download: [SparCraft Windows Standalone Executable](https://code.google.com/p/sparcraft/downloads/detail?name=SparCraft_windows_exe.zip&can=2&q=)
 
