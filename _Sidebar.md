@@ -13,6 +13,9 @@
 
 * [Introduction](SparCraft-Introduction)
 * [Installation Instructions](SparCraft-Installation-Instructions)
+  * [Include in a BWAPI Bot](SparCraft-Windows-Bot-Compilation)
+  * [Windows - Standalone Compilation](SparCraft-Windows-Standalone-Compilation)
+  * [Linux - Standalone Compilation](SparCraft-Linux-Standalone-Compilation)
 * [Standalone Executable](SparCraft-Standalone-Executable)
 * [Artificial Intelligence](SparCraft-Artificial-Intelligence)
 * [Tutorial & Samples](SparCraft-Tutorial)
