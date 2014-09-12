@@ -23,7 +23,6 @@ SparCraft is an open source StarCraft combat simulation package for Windows and 
     * [Simulation Settings Instructions](SparCraft-Simulation-Settings)
   * [Artificial Intelligence Methods in SparCraft](SparCraft-Artificial-Intelligence)
   * [Simple SparCraft Coding Tutorial](SparCraft-Tutorial)
-  * [Academic Publications](SparCraft-Academic-Publications)
 
 Here is a video (click to play) of a sample SparCraft experiment playing for battles of size 32 vs. 32 units. The visualization is written in OpenGL and is included in the SparCraft download:
 
