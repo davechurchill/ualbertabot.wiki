@@ -3,8 +3,8 @@
 * [Installation Instructions](Installation-Instructions)
 * [Artificial Intelligence](Artificial-Intelligence)
 * [Design and Architecture](Design-and-Architecture)
-  * [Build Orders]()
-  * [Unit Micro]()
+  * [Build Orders](UAlbertaBot-Build-Orders)
+  * [Unit Micro](UAlbertaBot-Unit-Micro)
   * [Worker Allocation]()
   * [Path Finding]()
 
