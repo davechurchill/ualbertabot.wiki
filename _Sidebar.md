@@ -8,7 +8,7 @@
   * [Worker Allocation](UAlbertaBot-Worker-Allocation)
   * [Path Finding](UAlbertaBot-Path-Finding)
 
-### SparCraft
+### [SparCraft](SparCraft-Home)
 
 * [Introduction](SparCraft-Introduction)
 * [Installation Instructions](SparCraft-Installation-Instructions)
