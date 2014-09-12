@@ -10,7 +10,7 @@ The standalone executable which will allow you to run your own simulation experi
 
 The only requirement is the [Visual C++ Redistributable for Visual Studio 2012](http://www.microsoft.com/visualstudio/11/en-us/downloads/vc-redist#vc-redist)
 
-http://webdocs.cs.ualberta.ca/~cdavid/starcraftaicomp/sparcraft.png
+![](http://webdocs.cs.ualberta.ca/~cdavid/starcraftaicomp/sparcraft.png)
 
 ### Linux Compiling
 
