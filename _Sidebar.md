@@ -5,7 +5,7 @@
 * [Design and Architecture](Design-and-Architecture)
   * [Build Orders](UAlbertaBot-Build-Orders)
   * [Unit Micro](UAlbertaBot-Unit-Micro)
-  * [Worker Allocation]()
+  * [Worker Allocation](UAlbertaBot-Worker-Allocation)
   * [Path Finding]()
 
 
