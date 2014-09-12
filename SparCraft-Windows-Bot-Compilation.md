@@ -27,6 +27,7 @@ To use SparCraft in a BWAPI bot, it must be compiled under the v90 platform tool
 ### Compiling - Step By Step Instructions
 
 To build `SparCraft.lib`:
+
 1. Install Visual Studio 2012
 2. Install the [Required Compilation Libraries](SparCraft-Required-Libraries)
 3. Set BWAPI_DIR environment variable to bwapidata folder
