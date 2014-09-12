@@ -17,6 +17,7 @@
   * [Windows Compilation](SparCraft-Windows-Standalone-Compilation)
   * [Linux Compilation](SparCraft-Linux-Standalone-Compilation)
 * [Standalone Executable](SparCraft-Standalone-Executable)
+  * [Simulation Settings](SparCraft-Simulation-Settings)
 * [Artificial Intelligence](SparCraft-Artificial-Intelligence)
 * [Tutorial & Samples](SparCraft-Tutorial)
 * [Academic Publications](SparCraft-Academic-Publications)
