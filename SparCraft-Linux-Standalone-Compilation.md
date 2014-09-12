@@ -6,7 +6,7 @@ SparCraft works in Linux via the bwapidata library! Linux is actually the easies
 2. Change directory to the SparCraft root directory
 3. Run the following command to compile (someone please give me a Makefile!):
 
-   `g++ -O3 source/*.cpp bwapidata/include/*.cpp source/glfont/*.cc -Ibwapidata/include -Isource/glfont -o SparCraft `sdl-config --cflags --libs` -lGL -lGLU -lSDL_image`
+    g++ -O3 source/*.cpp bwapidata/include/*.cpp source/glfont/*.cc -Ibwapidata/include -Isource/glfont -o SparCraft `sdl-config --cflags --libs` -lGL -lGLU -lSDL_image
 
 4. Run the following command for a sample experiment:
 
