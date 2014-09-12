@@ -13,7 +13,7 @@
 
 * [Introduction](SparCraft-Introduction)
 * [Installation Instructions](SparCraft-Installation-Instructions)
-  * [Compile With BWAPI Bot](SparCraft-Windows-Bot-Compilation)
+  * [Include in BWAPI Bot](SparCraft-Windows-Bot-Compilation)
   * [Windows Compilation](SparCraft-Windows-Standalone-Compilation)
   * [Linux Compilation](SparCraft-Linux-Standalone-Compilation)
 * [Standalone Executable](SparCraft-Standalone-Executable)
