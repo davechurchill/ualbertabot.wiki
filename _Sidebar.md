@@ -8,14 +8,14 @@
   * [Worker Allocation](UAlbertaBot-Worker-Allocation)
   * [Path Finding](UAlbertaBot-Path-Finding)
 
-
 ### SparCraft
 
-* [Introduction](Temp)
-* [Installation Instructions](Temp)
-* [Standalone Executable](Temp)
-* [Artificial Intelligence](Temp)
-* [Academic Publications](Temp)
+* [Introduction](SparCraft-Introduction)
+* [Installation Instructions](SparCraft-Installation-Instructions)
+* [Standalone Executable](SparCraft-Standalone-Executable)
+* [Artificial Intelligence](SparCraft-Artificial-Intelligence)
+* [Tutorial & Samples](SparCraft-Tutorial)
+* [Academic Publications](SparCraft-Academic-Publications)
 
 ### BOSS
 
