@@ -5,10 +5,11 @@
 * [Artificial Intelligence](Artificial-Intelligence)
 * [AIIDE StarCraft AI Competition](http://webdocs.cs.ualberta.ca/~cdavid/starcraftaicomp/)
 
-* [How to Modify Build Orders & Unit Production]()
-* [How to Modify Combat Logic and Unit Micromanagement]()
-* [How to Modify Worker Jobs and Allocation]()
-* [How to Modify Path Finding]()
+**How to Modify**
+* [Build Orders & Unit Production]()
+* [Combat Logic and Unit Micromanagement]()
+* [Worker Jobs and Allocation]()
+* [Path Finding]()
 
 ### SparCraft
 
