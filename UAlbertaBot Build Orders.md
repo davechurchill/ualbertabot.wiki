@@ -1,4 +1,4 @@
-### Build Order Overview =
+### Build Order Overview
 
 All unit production in UAlbertaBot is handled by the `ProductionManager` class
 
@@ -21,9 +21,9 @@ Here is the control flow for `ProductionManager.update()` which is called every 
 
 The events under which a new build order are triggered are listed below
 
-= Implementation =
+### Implementation
 
-Build orders in UAlbertaBot are handled by the [https://code.google.com/p/ualbertabot/source/browse/trunk/UAlbertaBot/Source/base/BuildOrderQueue.h BuildOrderQueue], which stores a priority-sorted queue of `BuildOrderItem` objects. 
+Build orders in UAlbertaBot are handled by the `BuildOrderQueue` class, which stores a priority-sorted queue of `BuildOrderItem` objects. 
 
 {{{
 class BuildOrderItem 
@@ -34,10 +34,10 @@ class BuildOrderItem
 };
 }}}
 
-A `BuildOrderItem` is essentially just a container which holds
-  * [http://code.google.com/p/ualbertabot/source/browse/trunk/UAlbertaBot/Source/base/MetaType.h MetaType] - A custom container for a BWAPI buildable types
-  * `int` - The priority of the item in the queue
-  * `bool` - Whether the object 'blocks' the next item in the build order. If an item is blocking, items with lower priority in the queue can be built until it is made. If an item is not blocking, the next item in the queue will be built if its resources are available before the that item. To ensure a build order will be executed in exact order, set all items blocking to true.
+A `BuildOrderItem` is a container which holds
+  * `MetaType` object - A custom container for all BWAPI buildable types
+  * `priority` - The priority of the item in the queue
+  * `blocking` - Whether the object 'blocks' the next item in the build order. If an item is blocking, items with lower priority in the queue can be built until it is made. If an item is not blocking, the next item in the queue will be built if its resources are available before the that item. To ensure a build order will be executed in exact order, set all items blocking to true.
 
 A [http://code.google.com/p/ualbertabot/source/browse/trunk/UAlbertaBot/Source/base/MetaType.h MetaType] object is a custom class which is able to store either of the three BWAPI buildable/trainable types. It holds either a `BWAPI::UnitType`, `BWAPI::TechType` or `BWAPI::UpgradeType`. It was created so that the `BuildOrderQueue` only needs to store a single object type. To create a `MetaType` simply call its constructor with one of the 3 listed types:
 
