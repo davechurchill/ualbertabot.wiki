@@ -5,7 +5,7 @@
   * [Build Orders]()
   * [Unit Micro]()
   * [Worker Allocation]()
-* [Path Finding]()
+  * [Path Finding]()
 * [Artificial Intelligence](Artificial-Intelligence)
 
 
