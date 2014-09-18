@@ -4,10 +4,10 @@
 
 ### Prerequisites
 
-UAlbertaBot is currently being maintained using Visual Studio 2013, which is required to open the project file and build the source code.
+UAlbertaBot is currently being maintained using [Visual Studio 201](http://msdn.microsoft.com/en-us/library/dd831853.aspx), which is required to open the project file and build the source code.
 
 List of Prerequisites for Bot Compiling:
-  * [Visual Studio 2013](http://www.microsoft.com/visualstudio/11/en-us) (to open project files)
+  * [Visual Studio 2013](http://msdn.microsoft.com/en-us/library/dd831853.aspx) (to open project files)
   * [Visual Studio 2010](http://www.microsoft.com/visualstudio/eng/downloads) and [Visual Studio 2008](http://www.microsoft.com/visualstudio/eng/downloads) (required for VS2013 to get v90 support) Note: For some systems, only one of these is necessary, but if one doesn't work try installing both. I know this is annoying, sorry
   * [BWAPI 3.7.4](http://code.google.com/p/bwapi/)
   * [BOOST 1.47.0](http://www.boost.org/) (or higher)
