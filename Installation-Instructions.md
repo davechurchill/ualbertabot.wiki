@@ -4,7 +4,7 @@
 
 ### Prerequisites
 
-UAlbertaBot is currently being maintained using [Visual Studio 201](http://msdn.microsoft.com/en-us/library/dd831853.aspx), which is required to open the project file and build the source code.
+UAlbertaBot is currently being maintained using [Visual Studio 2013](http://msdn.microsoft.com/en-us/library/dd831853.aspx), which is required to open the project file and build the source code.
 
 List of Prerequisites for Bot Compiling:
   * [Visual Studio 2013](http://msdn.microsoft.com/en-us/library/dd831853.aspx) (to open project files)
