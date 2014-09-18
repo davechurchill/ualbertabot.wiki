@@ -4,7 +4,7 @@
 
 ### Prerequisites
 
-UAlbertaBot is currently being maintained using Visual Studio 2013. Any version of Visual Studio can be used to compile the source, however the only VS Project files I will be actively maintaining are in VS 2013.
+UAlbertaBot is currently being maintained using Visual Studio 2013, which is required to open the project file and build the source code.
 
 List of Prerequisites for Bot Compiling:
   * [Visual Studio 2013](http://www.microsoft.com/visualstudio/11/en-us) (to open project files)
