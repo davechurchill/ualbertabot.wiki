@@ -38,6 +38,7 @@ NOTE: These variables **CANNOT CONTAIN SPACES**! (Visual Studio limitation)
 ### How to run
 
 1. Install the [BWAPI tools and libraries](http://code.google.com/p/bwapi/wiki/UsingBWAPI)
+  * If the installer doesn't work (probably caused by python versioning), simply extract the zip file to a folder, copy the contents of the BWAPI/WINDOWS folder to Windows/System32, and the contents of the BWAPI/Starcraft folder to your Starcraft folder
 2. Run Chaoslauncher.exe (obtained from BWAPI project) 
 3. Modify Chaoslauncher config to point to the compiled UAlbertaBot.dll
 4. Run StarCraft using Chaoslauncher
