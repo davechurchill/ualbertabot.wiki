@@ -9,16 +9,16 @@ UAlbertaBot is currently being maintained using [Visual Studio 2013](http://msdn
 List of Prerequisites for Bot Compiling:
   * [Visual Studio 2013](http://msdn.microsoft.com/en-us/library/dd831853.aspx) (to open project files)
   * [Visual Studio 2010](http://www.microsoft.com/visualstudio/eng/downloads) and [Visual Studio 2008](http://www.microsoft.com/visualstudio/eng/downloads) (required for VS2013 to get v90 support) Note: For some systems, only one of these is necessary, but if one doesn't work try installing both. I know this is annoying, sorry
-  * [BWAPI 3.7.4](http://code.google.com/p/bwapi/)
-  * [BOOST 1.47.0](http://www.boost.org/) (or higher)
+  * [BWAPI 4.0.2?](http://code.google.com/p/bwapi/)
+  * [BWTA2](https://bitbucket.org/auriarte/bwta2/downloads) 
 
 The UAlbertaBot project files use Windows Environment Variables to point to their required libraries.
 
 ![Visual Studio Project Settings](images/project.jpg)
 
 List of Required Windows System Environment Variables:
-* BWAPI_DIR - BWAPI 3.7.4 root directory
-* BOOST_DIR - BOOST root directory
+* BWAPI_DIR - BWAPI root directory
+* BWTA_DIR - BWTA2 root directory
 
 To edit these in Windows 7 right click "My Computer" > Properties > Advanced System Settings > Environment Variables:
 
