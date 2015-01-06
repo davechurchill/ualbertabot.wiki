@@ -28,11 +28,9 @@ NOTE: These variables **CANNOT CONTAIN SPACES**! (Visual Studio limitation)
 ### How to compile
 
 1. Open `UAlbertaBot/VisualStudio/UAlbertaBot.sln` in Visual Studio 2013
-2. If prompted, choose not to upgrade the projects (bwapi requires v90)
-3. Select Release mode 
-4. Ensure that the "Configuration Properties" > "General" > "Platform Toolset" for all projects is set to "v90"
-5. Build the UAlbertaBot project (all projects will be built)
-6. Compiled .dll will go to the UAlbertaBot/bin directory
+2. Select Release mode 
+3. Build the UAlbertaBot project (all projects will be built)
+4. Compiled .dll will go to the UAlbertaBot/bin directory
 
 ### How to run
 
