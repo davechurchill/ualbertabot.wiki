@@ -4,6 +4,7 @@
 * [Installation Instructions](Installation-Instructions)
 * [Artificial Intelligence](Artificial-Intelligence)
 * [Design and Architecture](Design-and-Architecture)
+  * [Configuration File](UAlbertaBot-Configuration-File)
   * [Build Orders](UAlbertaBot-Build-Orders)
   * [Unit Micro](UAlbertaBot-Unit-Micro)
   * [Worker Allocation](UAlbertaBot-Worker-Allocation)
