@@ -1,6 +1,6 @@
 ### Download
 
-* To download the source code, simply clone the repo to Desktop
+* To download the source code, simply clone the repo to your machine
 
 ### Prerequisites
 
