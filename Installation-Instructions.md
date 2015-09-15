@@ -39,4 +39,4 @@ NOTE: These variables **CANNOT CONTAIN SPACES**! (Visual Studio limitation)
 3. Run Chaoslauncher.exe (comes with BWAPI) 
 4. Modify Chaoslauncher's BWAPI config to point to the compiled UAlbertaBot.dll
 5. Run StarCraft using Chaoslauncher
-6. To test the bot, start a game using Single Player-> Expansion-> Play Custom, select any standard multiplayer map and use "Melee" settings to start. Note: The bot will not work under any other settings or in the single player campagin. Make sure to set the bot race to Protoss if you are using the default configuration.
+6. To test the bot, start a game using Single Player-> Expansion-> Play Custom, select any standard multiplayer map and use "Melee" settings to start. Note: The bot will not work with more than one opponent or in the single player campaign. Make sure to set the bot race to Protoss if you are using the default configuration.
