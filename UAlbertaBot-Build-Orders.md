@@ -13,7 +13,7 @@ The control flow for `ProductionManager.update()` which is called every frame:
 
   * If an event occurs which triggers a new build order (events listed below)
     * Clear the current build order
-    * Get new build order goal from `StrategyManager`
+    * Get new build order goal from `StrategyManager`. The goal returned is dependent on which strategy is currently active.
     * Pass goal into the [BOSS](BOSS) (Build Order Search System) Project
     * Set build order to the returned result
   * If current build order contains items
@@ -101,4 +101,4 @@ void ProductionManager::performBuildOrderSearch(const std::vector<MetaPair> & go
 
 ### Overriding Build Order Search
 
-As mentioned above, by default UAlbertaBot uses a heuristic search algorithm to determine build orders from a goal vector of units. This system can be overridden (useful for Zerg since it doesn't work for them very well) by constructing your own build orders. Simply remove any code inside `ProductionManager` which calls the function `performBuildOrderSearch()` which sets the build order based on the search algorithm and replace this with your own custom build order code. You can then set the build order in `ProductionManager` using the method described above in the "Example Build Order" section.
+As mentioned above, by default UAlbertaBot uses a heuristic search algorithm to determine build orders from a goal vector of units. This system can be overridden by constructing your own build orders. Simply remove any code inside `ProductionManager` which calls the function `performBuildOrderSearch()` which sets the build order based on the search algorithm and replace this with your own custom build order code. You can then set the build order in `ProductionManager` using the method described above in the "Example Build Order" section.
