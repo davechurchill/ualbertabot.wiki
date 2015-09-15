@@ -1,3 +1,9 @@
 ### UAlbertaBot Configuration File
 
-The UAlbertaBot Configuration File can be seen here: [Configuration File] (https://github.com/davechurchill/ualbertabot/blob/master/UAlbertaBot/UAlbertaBot_Config.txt)
+A sample UAlbertaBot Configuration File can be seen here: [Sample Configuration File] (https://github.com/davechurchill/ualbertabot/blob/master/UAlbertaBot/UAlbertaBot_Config.txt)
+
+Most of the parameters in the configuration file are self explanatory. Some notes:
+
+* UAlbertaBot will load its default settings if the config file is not found
+* Edit UAlbertaBotModule.cpp's onStart() function to point to your config file location
+* The config file is written in JSON and must be valid JSON syntax to be parsed correctly
