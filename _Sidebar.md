@@ -22,5 +22,3 @@
 * [Tutorial & Samples](SparCraft-Tutorial)
 
 ### BOSS
-
-* [Introduction](Temp)
