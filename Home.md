@@ -33,3 +33,5 @@ Here is a video (click to play) of a sample SparCraft experiment playing for bat
 # BOSS
 
 The StarCraft Build Order Search System (BOSS) is a StarCraft: BroodWar build order search and simulation package used to plan all build orders in UAlbertaBot. Its documentation is incomplete.
+
+[![](http://img.youtube.com/vi/GhUUUVQBFRg/0.jpg)](http://www.youtube.com/watch?v=GhUUUVQBFRg)
