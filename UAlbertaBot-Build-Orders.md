@@ -38,10 +38,11 @@ A `BuildOrderItem` is a container which holds
   * `priority` - The priority of the item in the queue
   * `blocking` - Whether the object 'blocks' the next item in the build order. If an item is blocking, items with lower priority in the queue can be built until it is made. If an item is not blocking, the next item in the queue will be built if its resources are available before the that item. To ensure a build order will be executed in exact order, set all items blocking to true.
 
-A `MetaType` object is a custom class which is able to store either of the three BWAPI buildable/trainable types. It holds either a `BWAPI::UnitType`, `BWAPI::TechType` or `BWAPI::UpgradeType`. It was created so that the `BuildOrderQueue` only needs to store a single object type. To create a `MetaType` simply call its constructor with one of the 3 listed types:
+A `MetaType` object is a custom class which is able to store either of the three BWAPI buildable/trainable types. It holds either a `BWAPI::UnitType`, `BWAPI::TechType` or `BWAPI::UpgradeType`. It was created so that the `BuildOrderQueue` only needs to store a single object type. To create a `MetaType` simply call its constructor with one of the 3 listed types, or a string corresponding to a type:
 
     MetaType type(BWAPI::UnitTypes::Marine);
     MetaType type2(BWAPI::UpgradeTypes::Leg_Enhancements);
+    MetaType type3("Protoss_Probe");
 
 `BuildOrderItem`s are then inserted into the `BuildOrderQueue` by calling one of the following:
 
@@ -63,18 +64,18 @@ As an example, let's say we want to build the following items in order:
 
 You could insert each of these items into the `BuildOrderQueue` yourself from the `ProductionManager`, however a function already exists to do this job for you:
 
-    void ProductionManager::setBuildOrder(const std::vector<MetaType> & buildOrder);
+    void ProductionManager::setBuildOrder(const BuildOrder & buildOrder);
 
-This method takes an ordered vector of `MetaType` objects, clears the current `BuildOrderQueue` and inserts each type to be built in order. So  the safest and easiest way to set a custom build order is to call the following code somewhere within `ProductionManager`:
+This method takes as input a BuildOrder object, clears the current `BuildOrderQueue` and inserts each type to be built in order. So  the safest and easiest way to set a custom build order is to call the following code somewhere within `ProductionManager`:
 
-    std::vector<MetaType> buildOrder;
+    BuildOrder buildOrder;
 
-    buildOrder.push_back(MetaType(BWAPI::UnitTypes::Protoss_Probe));
-    buildOrder.push_back(MetaType(BWAPI::UnitTypes::Protoss_Probe));
-    buildOrder.push_back(MetaType(BWAPI::UnitTypes::Protoss_Pylon));
-    buildOrder.push_back(MetaType(BWAPI::UnitTypes::Protoss_Probe));
-    buildOrder.push_back(MetaType(BWAPI::UnitTypes::Protoss_Gateway));
-    buildOrder.push_back(MetaType(BWAPI::UnitTypes::Protoss_Zealot));
+    buildOrder.add(MetaType(BWAPI::UnitTypes::Protoss_Probe));
+    buildOrder.add(MetaType(BWAPI::UnitTypes::Protoss_Probe));
+    buildOrder.add(MetaType(BWAPI::UnitTypes::Protoss_Pylon));
+    buildOrder.add(MetaType(BWAPI::UnitTypes::Protoss_Probe));
+    buildOrder.add(MetaType(BWAPI::UnitTypes::Protoss_Gateway));
+    buildOrder.add(MetaType(BWAPI::UnitTypes::Protoss_Zealot));
 
     setBuildOrder(buildOrder);
 
