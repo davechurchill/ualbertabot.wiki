@@ -34,7 +34,7 @@ NOTE: These variables **CANNOT CONTAIN SPACES**! (Visual Studio limitation)
 
 ### How to run
 
-1. Install Starcraft: Broodwar and [upgrade it to version 1.16.1](https://us.battle.net/support/en/article/classic-game-patches)
+1. Install [Starcraft: Broodwar](https://us.battle.net/shop/en/product/starcraft) and [upgrade it to version 1.16.1](https://us.battle.net/support/en/article/classic-game-patches)
 2. Install BWAPI 4.1.2 from the link above.
 3. Run Chaoslauncher.exe (obtained from BWAPI project) 
 4. Modify Chaoslauncher config to point to the compiled UAlbertaBot.dll
