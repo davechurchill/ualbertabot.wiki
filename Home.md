@@ -5,7 +5,7 @@ UAlbertaBot is a StarCraft:BroodWar playing bot written in C++ with [BWAPI: The 
 * [Installation & Compilation Instructions](Installation-Instructions)
 * [Artificial Intelligence Systems used in UAlbertaBot](Artificial-Intelligence)
 * [Bot Design and Architecture](Design-and-Architecture)
-  * [How to Modify the UAlbertaBot Configuration File](UAlbertaBot-Configuration-File)
+  * [How to use the UAlbertaBot Configuration File](UAlbertaBot-Configuration-File)
   * [How to Modify Build Orders & Unit Production](UAlbertaBot-Build-Orders)
   * [How to Modify Combat Logic and Unit Micromanagement](UAlbertaBot-Unit-Micro)
   * [How to Modify Worker Jobs and Allocation](UAlbertaBot-Worker-Allocation)
