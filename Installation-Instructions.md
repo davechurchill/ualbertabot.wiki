@@ -36,7 +36,7 @@ NOTE: These variables **CANNOT CONTAIN SPACES**! (Visual Studio limitation)
 
 1. Install [Starcraft: Broodwar](https://us.battle.net/shop/en/product/starcraft) and [upgrade it to version 1.16.1](https://us.battle.net/support/en/article/classic-game-patches)
 2. Install BWAPI 4.1.2 from the link above.
-3. Run Chaoslauncher.exe (obtained from BWAPI project) 
-4. Modify Chaoslauncher config to point to the compiled UAlbertaBot.dll
+3. Run Chaoslauncher.exe (comes with BWAPI) 
+4. Modify Chaoslauncher's BWAPI config to point to the compiled UAlbertaBot.dll
 5. Run StarCraft using Chaoslauncher
-6. To test the bot, start a game using Single Player-> Expansion-> Play Custom, select any standard multiplayer map and use "Melee" settings to start. Note: The bot will not work under any other settings or in the single player campagin
+6. To test the bot, start a game using Single Player-> Expansion-> Play Custom, select any standard multiplayer map and use "Melee" settings to start. Note: The bot will not work under any other settings or in the single player campagin. Make sure to set the bot race to Protoss if you are using the default configuration.
