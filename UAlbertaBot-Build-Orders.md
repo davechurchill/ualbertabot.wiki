@@ -1,11 +1,12 @@
 ### Build Order Overview
 
+Strategies in UAlbertaBot are defined in the bot's configuration file. You define a strategy by giving it a name and declaring an opening build order. You then specify which strategy that the bot is currently using.
+
 All unit production in UAlbertaBot is handled by the `ProductionManager` class
 
-`ProductionManager`'s constructor sets an initial build order as follows:
+`ProductionManager`'s constructor sets the opening build order that you specified in your strategy:
 
   * Initially set build order to 'opening book' build order from `StrategyManager`
-    * These build orders are listed in the `OpeningBuildOrders` class
     * These opening book build orders will occur in entirety until an event happens which triggers a new build order to be searched
 
 The control flow for `ProductionManager.update()` which is called every frame:
