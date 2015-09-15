@@ -4,7 +4,7 @@
 
 ### Prerequisites
 
-UAlbertaBot is currently being maintained using [Visual Studio 2013](https://msdn.microsoft.com/en-us/library/dd831853(v=vs.120).aspx), which is required to open the project file and build the source code. If you are a UofA Computing Science student, you can get the Ultimate edition of VS2013 for free through the DreamSpark program.
+UAlbertaBot is currently being maintained using [Visual Studio 2013](https://msdn.microsoft.com/en-us/library/dd831853(v=vs.120).aspx), which is required to open the project file and build the source code. 
 
 List of Prerequisites for Bot Compiling:
   * [Visual Studio 2013](https://msdn.microsoft.com/en-us/library/dd831853(v=vs.120).aspx) - [Direct Download Link](https://go.microsoft.com/fwlink/?LinkId=532506&clcid=0x409)
