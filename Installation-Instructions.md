@@ -34,7 +34,7 @@ NOTE: These variables **CANNOT CONTAIN SPACES**! (Visual Studio limitation)
 
 ### How to run
 
-1. Install the latest version of BWAPI from github clone. Must be VS 2013 compatible 
+1. Install BWAPI 4.1.2 from the link above.
 2. Run Chaoslauncher.exe (obtained from BWAPI project) 
 3. Modify Chaoslauncher config to point to the compiled UAlbertaBot.dll
 4. Run StarCraft using Chaoslauncher
