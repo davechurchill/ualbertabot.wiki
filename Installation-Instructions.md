@@ -38,10 +38,11 @@ NOTE: These variables **CANNOT CONTAIN SPACES**! (Visual Studio limitation)
 2. Install BWAPI 4.1.2 from the link above.
 3. Run Chaoslauncher.exe (comes with BWAPI) 
 4. Modify Chaoslauncher's BWAPI config to point to the compiled UAlbertaBot.dll
-  * In Chaoslauncher click the 'BWAPI 4.1.2 Injector [RELEASE]' radio button
+  * In Chaoslauncher click the 'BWAPI 4.1.2 Injector [RELEASE]' option and make sure that it is checked
   * Click the 'Config' button near the bottom
   * Edit the `ai` parameter to point to your UAlbertaBot.dll
-  * edit the `ai_dbg' parameter to point to your UAlbertaBot_d.dll
+  * Edit the `ai_dbg' parameter to point to your UAlbertaBot_d.dll
+  * Make sure to save the text file after editing
 5. Run StarCraft using Chaoslauncher
 6. To test the bot, start a game using Single Player-> Expansion-> Play Custom, select any standard multiplayer map and use "Melee" settings to start. Note: The bot will not work with more than one opponent or in the single player campaign. Make sure to set the bot race to Protoss if you are using the default configuration.
 
