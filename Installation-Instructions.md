@@ -48,7 +48,7 @@ How to edit Windows environment variables
   * Click the `Config` button near the bottom
   * Edit the `ai` parameter to point to your `path/to/UAlbertaBot.dll`
   * Make sure to save the text file after editing
-5. Edit the UAlbertaBot configuration file to your liking
+5. Edit the [UAlbertaBot configuration file](UAlbertaBot-Configuration-File) to your liking
 6. Run StarCraft using Chaoslauncher
 7. To test the bot, start a game using `Single Player` > `Expansion` > `Play Custom`, select any standard multiplayer map and use `Melee` settings to start. Note: The bot will not work with more than one opponent or in the single player campaign. Make sure to set the bot race to Protoss if you are using the default configuration.
 
