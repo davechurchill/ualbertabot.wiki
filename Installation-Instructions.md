@@ -25,7 +25,11 @@ How to edit Windows environment variables
   2. Click `Properties`
   3. Click `Advanced System Settings`
   4. Click `Environment Variables`
-* Windows 10: Right click `This PC` > `Properties` > `Advanced System Settings` > `Environment Variables`
+* Windows 10: 
+  1. Right click `This PC` in windows explorer
+  2. Click `Properties`
+  3. Click `Advanced System Settings`
+  4. Click `Environment Variables`
 
 ![Environment Variables](images/environment.jpg)
 
