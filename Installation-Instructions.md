@@ -33,6 +33,7 @@ How to edit Windows environment variables
 ### How to Compile
 
 1. Open `UAlbertaBot/VisualStudio/UAlbertaBot.sln` in Visual Studio 2013
+2. Edit the `UAlbertaBotModule.cpp::onStart()` function so that the call to `parseConfigFile()` points to where the UAlbertaBot configuration file exists on your machine
 2. Select `Release` mode 
 3. Build the UAlbertaBot project (all projects will be built)
 4. Compiled .dll will go to the `UAlbertaBot/bin` directory
