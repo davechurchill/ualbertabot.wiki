@@ -11,6 +11,8 @@ List of Prerequisites for Bot Compiling:
   * [BWAPI 4.1.2](https://github.com/bwapi/bwapi/releases/tag/v4.1.2)
   * [BWTA 2.2](https://bitbucket.org/auriarte/bwta2/downloads) - [Installation Instructions](https://bitbucket.org/auriarte/bwta2/wiki/Getting%20Started)
 
+Note: It is important that you install BWAPI and BWTA to directories without spaces in the directory name. This is due to an unfortunate Visual Studio bug when including libraries. Please change the default BWAPI install location from `Program Files` to a folder that does contain any spaces. For ease of use I recommend creating a folder on your drive called `c:\libraries` and installing both BWAPI and BWTA to that location.
+
 The UAlbertaBot project files use Windows Environment Variables to point to their required libraries.
 
 ![Visual Studio Project Settings](images/project.jpg)
@@ -27,8 +29,6 @@ How to edit Windows environment variables
 4. Click `Environment Variables`
 5. Click `New...`
 6. Enter the variable name on top and the associate directory on bottom
-
-NOTE: These variable names and values **CANNOT CONTAIN SPACES**! (Visual Studio limitation)
 
 ![Environment Variables](images/environment.jpg)
 
