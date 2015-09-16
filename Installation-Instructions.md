@@ -13,7 +13,7 @@ List of Prerequisites for Bot Compiling:
 
 **Note**: I recommend installing BWAPI and BWTA to directories without spaces in the directory name. This is due to a Visual Studio error when including libraries from directories with spaces which come from windows environment variables. Please change the default BWAPI install location from `Program Files` to a folder that does contain any spaces. For ease of use I recommend creating a folder on your drive called `c:\libraries\` and installing both BWAPI and BWTA to that location.
 
-The UAlbertaBot project files use Windows Environment Variables to point to their required libraries.
+The UAlbertaBot project files use Windows Environment Variables to point to its required BWAPI and BWTA libraries. You must edit your windows environment variables to point to the installation directories chosen for those libraries.
 
 ![Visual Studio Project Settings](images/project.jpg)
 
