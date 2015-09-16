@@ -4,8 +4,8 @@ UAlbertaBot is a StarCraft:BroodWar playing bot written in C++ with [BWAPI: The 
 
 Major Update: September 16th, 2015:
 * Upgraded UAlbertaBot to BWAPI 4.1.2 / BWTA 2.2
-* Added a [configuration file](UAlbertaBot-Configuration-File) which lets you change bot options / build orders without recompiling
-* Implemented a new strategy system so it's easier to add new strategies to the bot / change races
+* Added a [configuration file](UAlbertaBot-Configuration-File) which lets you change bot options and build orders without having recompile every time
+* Implemented a new strategy system so it's easier to add new strategies to the bot
 * Added an auto-observer mode which focuses the camera on 'interesting' positions so you can just sit back and watch the bot play
 * Added unit HP / progress bars to the interface for better viewing experience
 * Added much improved debug options
