@@ -5,6 +5,7 @@
 * Added a [configuration file](UAlbertaBot-Configuration-File) which lets you change bot options and build orders without having recompile every time
 * Implemented a new strategy system so it's easier to add new strategies to the bot
 * Added an auto-observer mode which focuses the camera on 'interesting' positions so you can just sit back and watch the bot play
+* Improved building placement so there shouldn't be any more time-outs
 * Added unit HP / progress bars to the interface for better viewing experience
 * Added much improved debug options
 
