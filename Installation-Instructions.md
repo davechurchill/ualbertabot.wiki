@@ -25,7 +25,7 @@ How to edit Windows environment variables
 2. Click `Properties`
 3. Click `Advanced System Settings`
 4. Click `Environment Variables`
-5. Click 'New..."
+5. Click `New...`
 6. Enter the variable name on top and the associate directory on bottom
 
 NOTE: These variable names and values **CANNOT CONTAIN SPACES**! (Visual Studio limitation)
