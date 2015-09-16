@@ -40,3 +40,4 @@ NOTE: These variables **CANNOT CONTAIN SPACES**! (Visual Studio limitation)
 4. Modify Chaoslauncher's BWAPI config to point to the compiled UAlbertaBot.dll
 5. Run StarCraft using Chaoslauncher
 6. To test the bot, start a game using Single Player-> Expansion-> Play Custom, select any standard multiplayer map and use "Melee" settings to start. Note: The bot will not work with more than one opponent or in the single player campaign. Make sure to set the bot race to Protoss if you are using the default configuration.
+7. If you get an error message that `libgmp-10.dll` or `libmpfr-4.dll` as missing it's because you didn't copy the BWTA2 dll files into your Windows directory, go back and follow the installation instructions
