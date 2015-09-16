@@ -11,7 +11,7 @@ List of Prerequisites for Bot Compiling:
   * [BWAPI 4.1.2](https://github.com/bwapi/bwapi/releases/tag/v4.1.2)
   * [BWTA 2.2](https://bitbucket.org/auriarte/bwta2/downloads) - [Installation Instructions](https://bitbucket.org/auriarte/bwta2/wiki/Getting%20Started)
 
-**Note**: It is important that you install BWAPI and BWTA to directories without spaces in the directory name. This is due to an unfortunate Visual Studio bug when including libraries from directories based on windows environment variables. Please change the default BWAPI install location from `Program Files` to a folder that does contain any spaces. For ease of use I recommend creating a folder on your drive called `c:\libraries\` and installing both BWAPI and BWTA to that location.
+**Note**: I recommend installing BWAPI and BWTA to directories without spaces in the directory name. This is due to a Visual Studio error when including libraries from directories based on windows environment variables. Please change the default BWAPI install location from `Program Files` to a folder that does contain any spaces. For ease of use I recommend creating a folder on your drive called `c:\libraries\` and installing both BWAPI and BWTA to that location.
 
 The UAlbertaBot project files use Windows Environment Variables to point to their required libraries.
 
