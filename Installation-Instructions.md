@@ -15,8 +15,6 @@ List of Prerequisites for Bot Compiling:
 
 The UAlbertaBot project files use Windows Environment Variables to point to its required BWAPI and BWTA libraries. You must edit your windows environment variables to point to the installation directories chosen for those libraries.
 
-![Visual Studio Project Settings](images/project.jpg)
-
 List of Required Windows System Environment Variables:
 * `BWAPI_DIR` - BWAPI 4.1.2 installation root directory
 * `BWTA_DIR` - BWTA 2.2 installation root directory
