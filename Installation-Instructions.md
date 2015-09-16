@@ -20,7 +20,11 @@ List of Required Windows System Environment Variables:
 * `BWTA_DIR` - BWTA 2.2 installation root directory
 
 How to edit Windows environment variables
-* Windows 7 or 8: Right click `My Computer` > `Properties` > `Advanced System Settings` > `Environment Variables`
+* Windows 7 or 8:
+  1. Right click `My Computer`
+  2. Click `Properties`
+  3. Click `Advanced System Settings`
+  4. Click `Environment Variables`
 * Windows 10: Right click `This PC` > `Properties` > `Advanced System Settings` > `Environment Variables`
 
 ![Environment Variables](images/environment.jpg)
