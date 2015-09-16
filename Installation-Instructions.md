@@ -19,7 +19,7 @@ List of Required Windows System Environment Variables:
 * `BWAPI_DIR` - BWAPI 4.1.2 installation root directory
 * `BWTA_DIR` - BWTA 2.2 installation root directory
 
-To edit these in Windows 7 right click "My Computer" > Properties > Advanced System Settings > Environment Variables:
+To edit these in Windows 7 right click `My Computer` > `Properties` > `Advanced System Settings` > `Environment Variables`:
 
 ![Environment Variables](images/environment.jpg)
 
@@ -36,13 +36,13 @@ NOTE: These variables **CANNOT CONTAIN SPACES**! (Visual Studio limitation)
 
 1. Install [Starcraft: Broodwar](https://us.battle.net/shop/en/product/starcraft) and [upgrade it to version 1.16.1](https://us.battle.net/support/en/article/classic-game-patches)
 2. Install BWAPI 4.1.2 from the link above.
-3. Run Chaoslauncher.exe (comes with BWAPI) 
+3. Run `Chaoslauncher.exe` (comes with BWAPI) 
 4. Modify Chaoslauncher's BWAPI config to point to the compiled `UAlbertaBot.dll`
   * In Chaoslauncher click the `BWAPI 4.1.2 Injector [RELEASE]` option and make sure that it is checked
   * Click the `Config` button near the bottom
   * Edit the `ai` parameter to point to your `path/to/UAlbertaBot.dll`
   * Make sure to save the text file after editing
 5. Run StarCraft using Chaoslauncher
-6. To test the bot, start a game using `Single Player` -> `Expansion` -> `Play Custom`, select any standard multiplayer map and use `Melee` settings to start. Note: The bot will not work with more than one opponent or in the single player campaign. Make sure to set the bot race to Protoss if you are using the default configuration.
+6. To test the bot, start a game using `Single Player` > `Expansion` > `Play Custom`, select any standard multiplayer map and use `Melee` settings to start. Note: The bot will not work with more than one opponent or in the single player campaign. Make sure to set the bot race to Protoss if you are using the default configuration.
 
 Note: If you get an error message that `libgmp-10.dll` or `libmpfr-4.dll` as missing it's because you didn't copy the BWTA2 dll files into your Windows directory, go back and follow the installation instructions
