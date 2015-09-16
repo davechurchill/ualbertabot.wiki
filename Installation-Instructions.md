@@ -30,14 +30,14 @@ How to edit Windows environment variables
 
 ![Environment Variables](images/environment.jpg)
 
-### How to compile
+### How to Compile
 
 1. Open `UAlbertaBot/VisualStudio/UAlbertaBot.sln` in Visual Studio 2013
 2. Select `Release` mode 
 3. Build the UAlbertaBot project (all projects will be built)
 4. Compiled .dll will go to the `UAlbertaBot/bin` directory
 
-### How to run
+### How to Run
 
 1. Install [Starcraft: Broodwar](https://us.battle.net/shop/en/product/starcraft) and [upgrade it to version 1.16.1](https://us.battle.net/support/en/article/classic-game-patches)
 2. Install BWAPI 4.1.2 from the link above.
@@ -51,3 +51,21 @@ How to edit Windows environment variables
 6. To test the bot, start a game using `Single Player` > `Expansion` > `Play Custom`, select any standard multiplayer map and use `Melee` settings to start. Note: The bot will not work with more than one opponent or in the single player campaign. Make sure to set the bot race to Protoss if you are using the default configuration.
 
 Note: If you get an error message that `libgmp-10.dll` or `libmpfr-4.dll` as missing it's because you didn't copy the BWTA2 dll files into your Windows directory, go back and follow the installation instructions
+
+### How to Debug
+
+Debugging errors in a BWAPI bot can be very challenging. Luckily you can make use of Visual Studio's debugger to set break points and step through your code when errors occur. To debug UAlbertaBot:
+
+1. Follow the above `How to Compile` instructions but select `Debug` instead of `Release`
+2. The debug version of UAlbertaBot will go to `UAlbertaBot\bin\UAlbertaBot_d.dll`
+3. Follow the above 'How to Run` instructions with the following modifications
+  * In Chaoslauncher click the `BWAPI 4.1.2 Injector [DEBUG]` option and make sure that it is checked. Also make sure that the `[RELEASE]` option is unchecked
+  * Click the `Config` button near the bottom
+  * Edit the `ai_dbg` parameter to point to your `path/to/UAlbertaBot_d.dll`
+  * Edit the `pause_dbg` parameter to `ON`. This will pause Starcraft at the menu until it detects that you have correctly attached the Visual Studio Debugger to the Starcraft process
+  * Open the UAlbertaBot project as Administrator
+  * Under the `Debug` menu click `Attach to Process...` while Starcraft is running
+  * Select `Starcraft.exe` and click the `Attach` button. This may take a minute the first time you do it as it is loading all the debug symbols
+  * If you chose `auto_menu` in the BWAPI configuration, Starcraft will detect that the debugger is attached and start the game. If you are not using `auto_menu` you can now start the game normally
+  * The debugger is now attached, you should see a red `Stop` button in Visual Studio. You can now create break points by clicking to the left of the line number in the text editor (a red dot should appear)
+  
