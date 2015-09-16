@@ -9,7 +9,7 @@ UAlbertaBot is currently being maintained using [Visual Studio 2013](https://msd
 List of Prerequisites for Bot Compiling:
   * [Visual Studio 2013](https://msdn.microsoft.com/en-us/library/dd831853(v=vs.120).aspx) - [Direct Download Link](https://go.microsoft.com/fwlink/?LinkId=532506&clcid=0x409)
   * [BWAPI 4.1.2](https://github.com/bwapi/bwapi/releases/tag/v4.1.2)
-  * [BWTA2 2.2](https://bitbucket.org/auriarte/bwta2/downloads) - [Installation Instructions](https://bitbucket.org/auriarte/bwta2/wiki/Getting%20Started)
+  * [BWTA 2.2](https://bitbucket.org/auriarte/bwta2/downloads) - [Installation Instructions](https://bitbucket.org/auriarte/bwta2/wiki/Getting%20Started)
 
 The UAlbertaBot project files use Windows Environment Variables to point to their required libraries.
 
