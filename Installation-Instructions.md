@@ -19,7 +19,9 @@ List of Required Windows System Environment Variables:
 * `BWAPI_DIR` - BWAPI 4.1.2 installation root directory
 * `BWTA_DIR` - BWTA 2.2 installation root directory
 
-To edit these in Windows 7 right click `My Computer` > `Properties` > `Advanced System Settings` > `Environment Variables`:
+How to edit Windows environment variables
+* Windows 7 or 8: Right click `My Computer` > `Properties` > `Advanced System Settings` > `Environment Variables`
+* Windows 10: Right click `This PC` > `Properties` > `Advanced System Settings` > `Environment Variables`
 
 ![Environment Variables](images/environment.jpg)
 
