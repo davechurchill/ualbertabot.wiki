@@ -16,8 +16,8 @@ The UAlbertaBot project files use Windows Environment Variables to point to thei
 ![Visual Studio Project Settings](images/project.jpg)
 
 List of Required Windows System Environment Variables:
-* BWAPI_DIR - BWAPI root directory
-* BWTA_DIR - BWTA2 root directory
+* BWAPI_DIR - BWAPI 4.1.2 installation root directory
+* BWTA_DIR - BWTA 2.2 installation root directory
 
 To edit these in Windows 7 right click "My Computer" > Properties > Advanced System Settings > Environment Variables:
 
