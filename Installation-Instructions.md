@@ -16,8 +16,8 @@ The UAlbertaBot project files use Windows Environment Variables to point to thei
 ![Visual Studio Project Settings](images/project.jpg)
 
 List of Required Windows System Environment Variables:
-* BWAPI_DIR - BWAPI 4.1.2 installation root directory
-* BWTA_DIR - BWTA 2.2 installation root directory
+* `BWAPI_DIR` - BWAPI 4.1.2 installation root directory
+* `BWTA_DIR` - BWTA 2.2 installation root directory
 
 To edit these in Windows 7 right click "My Computer" > Properties > Advanced System Settings > Environment Variables:
 
@@ -28,9 +28,9 @@ NOTE: These variables **CANNOT CONTAIN SPACES**! (Visual Studio limitation)
 ### How to compile
 
 1. Open `UAlbertaBot/VisualStudio/UAlbertaBot.sln` in Visual Studio 2013
-2. Select Release mode 
+2. Select `Release` mode 
 3. Build the UAlbertaBot project (all projects will be built)
-4. Compiled .dll will go to the UAlbertaBot/bin directory
+4. Compiled .dll will go to the `UAlbertaBot/bin` directory
 
 ### How to run
 
@@ -43,6 +43,6 @@ NOTE: These variables **CANNOT CONTAIN SPACES**! (Visual Studio limitation)
   * Edit the `ai` parameter to point to your `path/to/UAlbertaBot.dll`
   * Make sure to save the text file after editing
 5. Run StarCraft using Chaoslauncher
-6. To test the bot, start a game using Single Player-> Expansion-> Play Custom, select any standard multiplayer map and use "Melee" settings to start. Note: The bot will not work with more than one opponent or in the single player campaign. Make sure to set the bot race to Protoss if you are using the default configuration.
+6. To test the bot, start a game using `Single Player` -> `Expansion` -> `Play Custom`, select any standard multiplayer map and use `Melee` settings to start. Note: The bot will not work with more than one opponent or in the single player campaign. Make sure to set the bot race to Protoss if you are using the default configuration.
 
 Note: If you get an error message that `libgmp-10.dll` or `libmpfr-4.dll` as missing it's because you didn't copy the BWTA2 dll files into your Windows directory, go back and follow the installation instructions
