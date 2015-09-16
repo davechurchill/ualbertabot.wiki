@@ -1,7 +1,5 @@
 # UAlbertaBot
 
-UAlbertaBot is a StarCraft:BroodWar playing bot written in C++ with [BWAPI: The BroodWar API](https://code.google.com/p/bwapi/). It has competed in most major StarCraft AI Competitions since 2010 and won the 2013 AIIDE StarCraft AI Competition. It is written by [David Churchill](http://webdocs.cs.ualberta.ca/~cdavid/), PhD student in [Computing Sciences](https://www.cs.ualberta.ca/) at the [University of Alberta](http://www.ualberta.ca/) and co-organizer of the [AIIDE StarCraft AI Competition](http://webdocs.cs.ualberta.ca/~cdavid/starcraftaicomp/).
-
 **Major Update: September 16th, 2015:**
 * Upgraded UAlbertaBot to BWAPI 4.1.2 / BWTA 2.2
 * Added a [configuration file](UAlbertaBot-Configuration-File) which lets you change bot options and build orders without having recompile every time
@@ -10,7 +8,7 @@ UAlbertaBot is a StarCraft:BroodWar playing bot written in C++ with [BWAPI: The 
 * Added unit HP / progress bars to the interface for better viewing experience
 * Added much improved debug options
 
-## Instructions
+UAlbertaBot is a StarCraft:BroodWar playing bot written in C++ with [BWAPI: The BroodWar API](https://code.google.com/p/bwapi/). It has competed in most major StarCraft AI Competitions since 2010 and won the 2013 AIIDE StarCraft AI Competition. It is written by [David Churchill](http://webdocs.cs.ualberta.ca/~cdavid/), PhD student in [Computing Sciences](https://www.cs.ualberta.ca/) at the [University of Alberta](http://www.ualberta.ca/) and co-organizer of the [AIIDE StarCraft AI Competition](http://webdocs.cs.ualberta.ca/~cdavid/starcraftaicomp/).
 
 * [Installation & Compilation Instructions](Installation-Instructions)
 * [Artificial Intelligence Systems used in UAlbertaBot](Artificial-Intelligence)
