@@ -1,6 +1,6 @@
 ### UAlbertaBot Installation & Tutorial Video
 
-Click the image below to watch the installation & tutorial video. 
+Click the image below to watch the installation & tutorial video. The video covers every step of the process after installing Starcraft and Visual Studio.
 
 [![](http://img.youtube.com/vi/lSmkDjFm3Tw/maxresdefault.jpg)](http://www.youtube.com/watch?v=lSmkDjFm3Tw)
 
