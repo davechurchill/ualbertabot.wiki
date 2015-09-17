@@ -20,7 +20,7 @@ UAlbertaBot is a StarCraft:BroodWar playing bot written in C++ with [BWAPI: The 
   * [How to Modify Worker Jobs and Allocation](UAlbertaBot-Worker-Allocation)
   * [How to Modify Path Finding](UAlbertaBot-Path-Finding)
 
-[![](http://img.youtube.com/vi/RRZ4Y5iuZsc/maxresdefault.jpg)](http://www.youtube.com/watch?v=RRZ4Y5iuZsc)
+[![](http://img.youtube.com/vi/RRZ4Y5iuZsc/0.jpg)](http://www.youtube.com/watch?v=Xpjp0sm2reE)
 
 # SparCraft
 
@@ -38,11 +38,10 @@ SparCraft is an open source StarCraft combat simulation package for Windows and 
 
 Here is a video (click to play) of a sample SparCraft experiment playing for battles of size 32 vs. 32 units. The visualization is written in OpenGL and is included in the SparCraft download:
 
-[![](http://img.youtube.com/vi/Xpjp0sm2reE/maxresdefault.jpg)](http://www.youtube.com/watch?v=RRZ4Y5iuZsc)
-[![](http://img.youtube.com/vi/Xpjp0sm2reE/0.jpg)](http://www.youtube.com/watch?v=Xpjp0sm2reE)
+[![](http://img.youtube.com/vi/Xpjp0sm2reE/maxresdefault.jpg)](http://www.youtube.com/watch?v=Xpjp0sm2reE)
 
 # BOSS
 
 The StarCraft Build Order Search System (BOSS) is a StarCraft: BroodWar build order search and simulation package used to plan all build orders in UAlbertaBot. Its documentation is incomplete.
 
-[![](http://img.youtube.com/vi/GhUUUVQBFRg/0.jpg)](http://www.youtube.com/watch?v=GhUUUVQBFRg)
+[![](http://img.youtube.com/vi/GhUUUVQBFRg/maxresdefault.jpg)](http://www.youtube.com/watch?v=GhUUUVQBFRg)
