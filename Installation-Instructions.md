@@ -1,5 +1,7 @@
 ### UAlbertaBot Installation & Tutorial Video
 
+Click the image below to watch the installation & tutorial video. All the instructions are also written below in text form.
+
 [![](http://img.youtube.com/vi/lSmkDjFm3Tw/0.jpg)](http://www.youtube.com/watch?v=lSmkDjFm3Tw)
 
 ### Download
