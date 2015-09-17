@@ -1,3 +1,7 @@
+### UAlbertaBot Installation & Tutorial Video
+
+[![](http://img.youtube.com/vi/lSmkDjFm3Tw/0.jpg)](http://www.youtube.com/watch?v=lSmkDjFm3Tw)
+
 ### Download
 
 * To download the source code, simply clone the repo to your machine
