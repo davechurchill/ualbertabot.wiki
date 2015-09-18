@@ -58,7 +58,7 @@ How to edit Windows environment variables
 6. Run StarCraft using Chaoslauncher
 7. To test the bot, start a game using `Single Player` > `Expansion` > `Play Custom`, select any standard multiplayer map and use `Melee` settings to start. Note: The bot will not work with more than one opponent or in the single player campaign. Make sure to set the bot race to Protoss if you are using the default configuration.
 
-Note: If when you run UAlbertaBot it seems to be hanging, this means BWTA is parsing the map file for the first time. Please leave a minute or two to finish its analysis. This will only happen one time per map, as BWTA will save the data locally on disk after it finishes parsing.
+Note: If when you run UAlbertaBot it seems to be hanging, this means BWTA is parsing the map file for the first time. Please leave a minute or two to finish its analysis. This will only happen one time per map, as BWTA will save the data locally on disk after it finishes.
 
 Note: If you get an error message that `libgmp-10.dll` or `libmpfr-4.dll` as missing it's because you didn't copy the BWTA2 dll files into your Windows directory, go back and follow the installation instructions
 
