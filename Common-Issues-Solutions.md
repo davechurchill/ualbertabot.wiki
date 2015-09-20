@@ -19,3 +19,9 @@ After several years maintaining UAlbertaBot, several common issues have come up 
 **Issue**: I get an error message in-game saying `ERROR: Failed to load AI Module path\to\UAlbertaBot.dll`
 
 **Solution**: This is either caused by you typing the incorrect location into the BWAPI settings file, or by the file path containing spaces, which BWAPI doesn't like. Move the .dll file to a folder without spaces and try again.
+
+***
+
+**Issue**: I get an error message / Starcraft crashes when I try to run `Local PC` network game mode in Starcraft.
+
+**Solution**: This is usually caused by either `Chaoslauncher.exe` or `Starcraft.exe` not being run as administrator. Right click each .exe file, click `Proprties` > `Compatibility` > check `Run as Administrator` and try again.
