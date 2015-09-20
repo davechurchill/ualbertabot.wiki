@@ -65,6 +65,8 @@ Note: If when you run UAlbertaBot it seems to be hanging, this means BWTA is par
 
 Note: If you get an error message that `libgmp-10.dll` or `libmpfr-4.dll` as missing it's because you didn't copy the BWTA2 dll files into your Windows directory, go back and follow the installation instructions
 
+If you run into any issues while running the bot, please check the [Common Issues and Solutions](Common-Issues-and-Solutions) page for help.
+
 ### How to Debug
 
 Debugging errors in a BWAPI bot can be very challenging. Luckily you can make use of Visual Studio's debugger to set break points and step through your code when errors occur. To debug UAlbertaBot:
