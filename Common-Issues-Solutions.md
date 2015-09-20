@@ -2,7 +2,7 @@
 
 After several years maintaining UAlbertaBot, several common issues have come up during the installation or compilation process which are easily fixable but require some background knowledge and experience. Here are several common issues you may run into and their solutions.
 
-## Issues in Running the Bot
+## Running the Bot
 
 **Issue**: UAlbertaBot seems to hang on the first frame of the game
 
