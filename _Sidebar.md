@@ -2,6 +2,7 @@
 
 * [Home](Home)
 * [Installation Instructions](Installation-Instructions)
+* [Common Issues](Common-Issues-and-Solutions)
 * [Artificial Intelligence](Artificial-Intelligence)
 * [Design and Architecture](Design-and-Architecture)
   * [Configuration File](UAlbertaBot-Configuration-File)
