@@ -17,6 +17,8 @@ List of Prerequisites for Bot Compiling:
   * [BWAPI 4.1.2](https://github.com/bwapi/bwapi/releases/tag/v4.1.2)
   * [BWTA 2.2](https://bitbucket.org/auriarte/bwta2/downloads) - [Installation Instructions](https://bitbucket.org/auriarte/bwta2/wiki/Getting%20Started)
 
+**Note**: Install BWAPI and BWTA **after** you have installed and patched Starcraft to version 1.16.1. The BWAPI installer copies files to the Starcraft directory which are required to run BWAPI bots, and this will not be performed if you install it first.
+
 **Note**: I recommend installing BWAPI and BWTA to directories without spaces in the directory name. This is due to a Visual Studio error when including libraries from directories with spaces which come from windows environment variables. Please change the default BWAPI install location from `Program Files` to a folder that does contain any spaces. For ease of use I recommend creating a folder on your drive called `c:\libraries\` and installing both BWAPI and BWTA to that location.
 
 The UAlbertaBot project files use Windows Environment Variables to point to its required BWAPI and BWTA libraries. You must edit your windows environment variables to point to the installation directories chosen for those libraries.
