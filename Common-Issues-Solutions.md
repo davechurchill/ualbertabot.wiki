@@ -25,3 +25,9 @@ After several years maintaining UAlbertaBot, several common issues have come up 
 **Issue**: I get an error message / Starcraft crashes when I try to run `Local PC` network game mode in Starcraft.
 
 **Solution**: This is usually caused by either `Chaoslauncher.exe` or `Starcraft.exe` not being run as administrator. Right click each .exe file, click `Proprties` > `Compatibility` > check `Run as Administrator` and try again.
+
+***
+
+**Issue**: I get an error message in-game saying: `Couldn't find any configuration options, using defaults`
+
+**Solution**: The settings file wasn't found at the location pointed to in the `onStart()` function in [`UAlbertaBotModule.cpp`](https://github.com/davechurchill/ualbertabot/blob/master/UAlbertaBot/Source/UAlbertaBotModule.cpp), change the file location and try again.
