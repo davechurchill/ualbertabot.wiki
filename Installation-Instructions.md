@@ -47,16 +47,17 @@ How to edit Windows environment variables
 ### How to Run
 
 1. Install [Starcraft: Broodwar](https://us.battle.net/shop/en/product/starcraft) and [upgrade it to version 1.16.1](https://us.battle.net/support/en/article/classic-game-patches)
-2. Install BWAPI 4.1.2 from the link above.
-3. Run `Chaoslauncher.exe` (comes with BWAPI) 
-4. Modify Chaoslauncher's BWAPI config to point to the compiled `UAlbertaBot.dll`
+2. Install BWAPI 4.1.2 from the link above. 
+3. Ensure `Chaoslauncher.exe` and `Starcraft.exe` are set up to run as Administrator. Right click the .exe file, select `Properties` > `Compatibility` > check `Run as Administrator`
+4. Run `Chaoslauncher.exe` (comes with BWAPI) 
+5. Modify Chaoslauncher's BWAPI config to point to the compiled `UAlbertaBot.dll`
   * In Chaoslauncher click the `BWAPI 4.1.2 Injector [RELEASE]` option and make sure that it is checked
   * Click the `Config` button near the bottom
   * Edit the `ai` parameter to point to your `path/to/UAlbertaBot.dll`
   * Make sure to save the text file after editing
-5. Edit the [UAlbertaBot configuration file](UAlbertaBot-Configuration-File) to your liking
-6. Run StarCraft using Chaoslauncher
-7. To test the bot, start a game using `Single Player` > `Expansion` > `Play Custom`, select any standard multiplayer map and use `Melee` settings to start. Note: The bot will not work with more than one opponent or in the single player campaign. Make sure to set the bot race to Protoss if you are using the default configuration.
+6. Edit the [UAlbertaBot configuration file](UAlbertaBot-Configuration-File) to your liking
+7. Run StarCraft using Chaoslauncher
+8. To test the bot, start a game using `Single Player` > `Expansion` > `Play Custom`, select any standard multiplayer map and use `Melee` settings to start. Note: The bot will not work with more than one opponent or in the single player campaign. Make sure to set the bot race to Protoss if you are using the default configuration.
 
 Note: If when you run UAlbertaBot it seems to be hanging, this means BWTA is parsing the map file for the first time. Please leave a minute or two to finish its analysis. This will only happen one time per map, as BWTA will save the data locally on disk after it finishes.
 
