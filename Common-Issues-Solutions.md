@@ -14,3 +14,8 @@ After several years maintaining UAlbertaBot, several common issues have come up 
 
 **Solution**: This is caused by not correctly installing the BWTA libraries. Please check the installation instructions page and make sure to copy the BWTA .dll files to your Windows directory
 
+***
+
+**Issue**: I get an error message in-game saying `ERROR: Failed to load AI Module path\to\UAlbertaBot.dll`
+
+**Solution**: This is either caused by you typing the incorrect location into the BWAPI settings file, or by the file path containing spaces, which BWAPI doesn't like. Move the .dll file to a folder without spaces and try again.
