@@ -31,3 +31,9 @@ After several years maintaining UAlbertaBot, several common issues have come up 
 **Issue**: I get an error message in-game saying: `Couldn't find any configuration options, using defaults`
 
 **Solution**: The settings file wasn't found at the location pointed to in the `onStart()` function in [`UAlbertaBotModule.cpp`](https://github.com/davechurchill/ualbertabot/blob/master/UAlbertaBot/Source/UAlbertaBotModule.cpp), change the file location and try again.
+
+***
+
+**Issue**: I get an error message in-game saying: `Parsing of configuration file failed...`
+
+**Solution**: The settings file must be valid JSON in order to be parsed correctly. You can use a [JSON validation program](http://jsonlint.com/) to ensure your settings file is valid JSON before running the bot.
