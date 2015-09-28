@@ -59,7 +59,7 @@ Here is the complete sequential logic flow of UAlbertaBot:
         * For each occupied grid space, update its time last visited
       * `MapTools.update()`
         * N/A - `MapTools` is only polled for path finding details
-      * `StarcraftBuildOrderSearchManager.update()`
+      * `BOSSManager.update()`
         * If a goal is given, perform search for a given time limit
 
 ### Motivation
