@@ -12,7 +12,7 @@ UAlbertaBot is a StarCraft:BroodWar playing bot written in C++ with [BWAPI: The 
   * [How to Modify Worker Jobs and Allocation](UAlbertaBot-Worker-Allocation)
   * [How to Modify Path Finding](UAlbertaBot-Path-Finding)
 
-[![](http://img.youtube.com/vi/RRZ4Y5iuZsc/maxresdefault.jpg)](http://www.youtube.com/watch?v=RRZ4Y5iuZsc)
+[![](http://img.youtube.com/vi/RRZ4Y5iuZsc/0.jpg)](http://www.youtube.com/watch?v=RRZ4Y5iuZsc)
 
 # SparCraft
 
