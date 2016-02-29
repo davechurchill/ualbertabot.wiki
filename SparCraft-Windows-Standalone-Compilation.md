@@ -11,7 +11,7 @@ To use SparCraft, you must include its headers. Make sure your project includes 
 To compile SparCraft as a standalone Windows exe, you must have the following:
 
   * [Visual Studio 2013](http://msdn.microsoft.com/en-ca/vstudio) (or any with v120 toolset)
-  * [Required Compilation Libraries](SparCraft-Required-Libraries)
+  * BWAPI 4.12
 
 SparCraft uses the BWAPI library to obtain StarCraft data, and as such you must compile / link it with BWAPI 4.12 headers and binaries.
 
@@ -20,11 +20,10 @@ SparCraft uses the BWAPI library to obtain StarCraft data, and as such you must 
 To build `SparCraft.lib`:
 
 1. Install Visual Studio 2013 (or newer)
-2. Install the [Required Compilation Libraries](SparCraft-Required-Libraries)
-3. Set BWAPI_DIR environment variable to your BWAPI folder
-4. Launch Visual Studio 2013
-5. Open `SparCraft/VisualStudio/SparCraft.sln`
-6. Build `SparCraft` project (creates `SparCraft.lib`)
+2. Set BWAPI_DIR environment variable to your BWAPI folder
+3. Launch Visual Studio 2013
+4. Open `SparCraft/VisualStudio/SparCraft.sln`
+5. Build `SparCraft` project (creates `SparCraft.lib`)
 
 To build and run the main SparCraft.exe:
 
