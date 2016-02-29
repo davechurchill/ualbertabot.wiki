@@ -14,7 +14,7 @@ To use SparCraft, you must include its headers. Make sure your project includes 
 
 To compile SparCraft as a standalone Windows exe, you must have the following:
 
-  * [Visual Studio 2013](http://msdn.microsoft.com/en-ca/vstudio) (or 2013)
+  * [Visual Studio 2013](http://msdn.microsoft.com/en-ca/vstudio) 
   * BWAPI 4.1.2
 
 ### Compiling - Step By Step Instructions
