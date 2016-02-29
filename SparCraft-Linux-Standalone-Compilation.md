@@ -1,3 +1,5 @@
+### DEPRECATED, SparCraft Linux support currently not working
+
 SparCraft works in Linux via the bwapidata library! Linux is actually the easiest way to get SparCraft up and running.
 
 ### Instructions
