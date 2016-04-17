@@ -12,6 +12,7 @@ To compile SparCraft as a standalone Windows exe, you must have the following:
 
   * [Visual Studio 2013](http://msdn.microsoft.com/en-ca/vstudio) (or any with v120 toolset)
   * BWAPI 4.12
+  * SDL2 / SDL2_image (if you want to use the OpenGL GUI)
 
 SparCraft uses the BWAPI library to obtain StarCraft data, and as such you must compile / link it with BWAPI 4.12 headers and binaries.
 
