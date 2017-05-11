@@ -48,7 +48,7 @@ How to edit Windows environment variables
 
 ### How to Run
 
-1. Install [Starcraft: Broodwar](https://us.battle.net/shop/en/product/starcraft) and [upgrade it to version 1.16.1](https://us.battle.net/support/en/article/classic-game-patches)
+1. Install [Starcraft: Broodwar](https://us.battle.net/shop/en/product/starcraft) and [upgrade it to version 1.16.1](http://ftp.blizzard.com/pub/broodwar/patches/PC/BW-1161.exe)
 2. Install BWAPI 4.1.2 from the link above. 
 3. Ensure `Chaoslauncher.exe` and `Starcraft.exe` are set up to run as Administrator. Right click the .exe file, select `Properties` > `Compatibility` > check `Run as Administrator`
 4. Run `Chaoslauncher.exe` (comes with BWAPI) 
