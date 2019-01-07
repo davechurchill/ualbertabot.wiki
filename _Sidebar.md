@@ -1,7 +1,7 @@
 ### [UAlbertaBot](Home)
 
 * [Home](Home)
-* [Game Overview](Game Overview)
+* [Installation Instructions](Installation-Instructions)
 * [Common Issues](Common-Issues-and-Solutions)
 * [Artificial Intelligence](Artificial-Intelligence)
 * [Design and Architecture](Design-and-Architecture)
