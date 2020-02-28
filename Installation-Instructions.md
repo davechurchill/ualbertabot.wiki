@@ -1,5 +1,7 @@
 ### UAlbertaBot Installation & Tutorial Video
 
+Note: The below video is deprecated for install instructions - but still shows how to use the bot, so I'm leaving it up
+
 Click the image below to watch the [installation & tutorial video](https://www.youtube.com/watch?v=lSmkDjFm3Tw). The video covers every step of the process after installing Starcraft and Visual Studio.
 
 [![](http://img.youtube.com/vi/lSmkDjFm3Tw/maxresdefault.jpg)](http://www.youtube.com/watch?v=lSmkDjFm3Tw)
@@ -10,22 +12,20 @@ Click the image below to watch the [installation & tutorial video](https://www.y
 
 ### Prerequisites
 
-UAlbertaBot is currently being maintained using [Visual Studio 2013](https://msdn.microsoft.com/en-us/library/dd831853(v=vs.120).aspx), which is required to open the project file and build the source code. Visual Studio 2015 has been released, but UAlbertaBot has not yet been tested with it and the project file is still being actively maintained in Visual Studio 2013.
+UAlbertaBot is currently being maintained using Visual Studio 2019, which is required to open the project file and build the source code. 
 
 List of Prerequisites for Bot Compiling:
-  * [Visual Studio 2013](https://msdn.microsoft.com/en-us/library/dd831853(v=vs.120).aspx) - [Direct Download Link](https://go.microsoft.com/fwlink/?LinkId=532506&clcid=0x409)
-  * [BWAPI 4.1.2](https://github.com/bwapi/bwapi/releases/tag/v4.1.2)
-  * [BWTA 2.2](https://bitbucket.org/auriarte/bwta2/downloads) - [Installation Instructions](https://bitbucket.org/auriarte/bwta2/wiki/Getting%20Started)
+  * [Visual Studio 2019](https://visualstudio.microsoft.com/vs/)
+  * [BWAPI 4.4.0](https://github.com/bwapi/bwapi/releases/tag/v4.4.0)
 
-**Note**: Install BWAPI and BWTA **after** you have installed and patched Starcraft to version 1.16.1. The BWAPI installer copies files to the Starcraft directory which are required to run BWAPI bots, and this will not be performed if you install it first.
+**Note**: Install BWAPI **after** you have installed and patched Starcraft to version 1.16.1. The BWAPI installer copies files to the Starcraft directory which are required to run BWAPI bots, and this will not be performed if you install it first.
 
-**Note**: I recommend installing BWAPI and BWTA to directories without spaces in the directory name. This is due to a Visual Studio error when including libraries from directories with spaces which come from windows environment variables. Please change the default BWAPI install location from `Program Files` to a folder that does contain any spaces. For ease of use I recommend creating a folder on your drive called `c:\libraries\` and installing both BWAPI and BWTA to that location.
+**Note**: I recommend installing BWAPI to a directory without spaces in the directory name. This is due to a Visual Studio error when including libraries from directories with spaces which come from windows environment variables. Please change the default BWAPI install location from `Program Files` to a folder that does contain any spaces. For ease of use I recommend creating a folder on your drive called `c:\libraries\` and installing BWAPI to that location.
 
-The UAlbertaBot project files use Windows Environment Variables to point to its required BWAPI and BWTA libraries. You must edit your windows environment variables to point to the installation directories chosen for those libraries.
+The UAlbertaBot project files use Windows Environment Variables to point to its required BWAPI libraries. You must edit your windows environment variables to point to the installation directories chosen for those libraries.
 
 List of Required Windows System Environment Variables:
-* `BWAPI_DIR` - BWAPI 4.1.2 installation root directory
-* `BWTA_DIR` - BWTA 2.2 installation root directory
+* `BWAPI_DIR` - BWAPI installation root directory
 
 How to edit Windows environment variables
 
@@ -49,11 +49,11 @@ How to edit Windows environment variables
 ### How to Run
 
 1. Install [Starcraft: Broodwar](https://us.battle.net/shop/en/product/starcraft) and [upgrade it to version 1.16.1](http://ftp.blizzard.com/pub/broodwar/patches/PC/BW-1161.exe)
-2. Install BWAPI 4.1.2 from the link above. 
+2. Install BWAPI from the link above. 
 3. Ensure `Chaoslauncher.exe` and `Starcraft.exe` are set up to run as Administrator. Right click the .exe file, select `Properties` > `Compatibility` > check `Run as Administrator`
 4. Run `Chaoslauncher.exe` (comes with BWAPI) 
 5. Modify Chaoslauncher's BWAPI config to point to the compiled `UAlbertaBot.dll`
-  * In Chaoslauncher click the `BWAPI 4.1.2 Injector [RELEASE]` option and make sure that it is checked
+  * In Chaoslauncher click the `BWAPI XXX Injector [RELEASE]` option and make sure that it is checked
   * Click the `Config` button near the bottom
   * Edit the `ai` parameter to point to your `path/to/UAlbertaBot.dll`
   * Make sure to save the text file after editing
@@ -62,8 +62,6 @@ How to edit Windows environment variables
 8. To test the bot, start a game using `Single Player` > `Expansion` > `Play Custom`, select any standard multiplayer map and use `Melee` settings to start. Note: The bot will not work with more than one opponent or in the single player campaign. Make sure to set the bot race to Protoss if you are using the default configuration.
 
 Note: If when you run UAlbertaBot it seems to be hanging, this means BWTA is parsing the map file for the first time. Please leave a minute or two to finish its analysis. This will only happen one time per map, as BWTA will save the data locally on disk after it finishes.
-
-Note: If you get an error message that `libgmp-10.dll` or `libmpfr-4.dll` as missing it's because you didn't copy the BWTA2 dll files into your Windows directory, go back and follow the installation instructions
 
 If you run into any issues while running the bot, please check the [Common Issues and Solutions](Common-Issues-and-Solutions) page for help.
 
