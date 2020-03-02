@@ -36,7 +36,7 @@ UAlbertaBot is currently being maintained using Visual Studio 2019, which is req
   4. Copy the files from BWAPI's Windows folder into your `c:\Windows` directory, or StarCraft directory
 
 **Windows Environment Variable**
-  1. Create a Windows Environment variable called `BWAPI_DIR` which points do the BWAPI install directory
+  1. Create a Windows Environment variable called `BWAPI_DIR`. The value of this variable should be the BWAPI install directory full path
   2. Open Start menu, type `env` and the option to edit environment variables appears
   
 ## Step 2: Compile BWAPI and UAlbertaBot
