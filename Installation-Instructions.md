@@ -6,7 +6,7 @@ Here you will find step-by-step instructions to install and use UAlbertaBot
 
 UAlbertaBot is currently being maintained using Visual Studio 2019, which is required to open the project file and build the source code. Only use the exact versions of everything listed below.
 
-List of Prerequisites for Bot Compiling:
+**List of Prerequisites for Bot Compiling:**
   * [Visual Studio 2019](https://visualstudio.microsoft.com/vs/)
   * [UAlbertaBot](https://github.com/davechurchill/ualbertabot) Source Code (this repo)
   * [StarCraft: Broodwar (v 1.16.1)](http://ftp.blizzard.com/pub/broodwar/patches/PC/BW-1161.exe)
