@@ -16,7 +16,7 @@ UAlbertaBot is currently being maintained using Visual Studio 2019, which is req
   1. Install Visual Studio 2019 from the Microsoft website, which may take several minutes
   2. Only the C++ development options are required
 
-** Install Starcraft**
+**Install Starcraft**
   1. Install StarCraft: Broodwar version 1.16.1 (this is the only version that will work). 
   2. Connecting to battle.net or running any game patcher after this step will break the install, and you'll need to re-install Starcraft from scratch
 
