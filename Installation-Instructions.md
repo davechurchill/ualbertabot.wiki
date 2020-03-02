@@ -46,7 +46,7 @@ UAlbertaBot is currently being maintained using Visual Studio 2019, which is req
    2. Open the `ExampleProjects.sln` VS solution file in VS2019
    3. Right click each project in the solution, choose 'General', and change 'Platform Toolset' to VS2019 (v142). This step is necessary because the BWAPI project was created using VS2017
    4. Right click and Compile the BWAPILIB and BWAPIClient projects. This will produce the required LIB files that UAlbertaBot will link against
-   5. Complete steps 3 and 4 for both `Release` and `Debug` versions (select left of Win32 in VS)
+   5. Complete steps 3 and 4 for both `Release` and `Debug` versions (select version in the top toolbar)
 
 **Compile UAlbertaBot**
   1. Open `UAlbertaBot/VisualStudio/UAlbertaBot.sln` in Visual Studio 2019
