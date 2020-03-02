@@ -30,54 +30,37 @@ How to edit Windows environment variables
 3. Click `Advanced System Settings`
 4. Click `Environment Variables`
 5. Click `New...`
-6. Enter the variable name on top and the associate directory on bottom
-
-![Environment Variables](images/environment.jpg)
+6. Define the `BWAPI_DIR` variable to be the BWAPI install directory
 
 ### How to Compile
 
 1. Compiling BWAPI 4.4.0
    1. Download and install or extract BWAPI to a folder with no spaces in its name
+   2. Open the `ExampleProjects.sln` VS solution file in VS2019
+   3. Right click each project in the solution, choose 'General', and change 'Platform Toolset' to VS2019 (v142)
+   4. Right click and Compile the BWAPILIB and BWAPIClient projects. This will produce the required LIB files that UAlbertaBot will link against
+   5. Complete steps 3 and 4 for both `Release` and `Debug` versions (select left of Win32 in VS)
 
-1. Open `UAlbertaBot/VisualStudio/UAlbertaBot.sln` in Visual Studio 2013
-2. Edit the `onStart()` function in `UAlbertaBotModule.cpp` so that the call to `parseConfigFile()` points to where the UAlbertaBot configuration file exists on your machine. If you do not point to the correct location, UAlbertaBot's default settings will be used and an error message will print on game start.
-2. Select `Release` mode 
-3. Build the UAlbertaBot project (all projects will be built)
-4. Compiled .dll will go to the `UAlbertaBot/bin` directory
+2. Compiling UAlbertaBot
+  1. Open `UAlbertaBot/VisualStudio/UAlbertaBot.sln` in Visual Studio 2019
+  2. Select `Release` or `Debug` mode 
+  3. Build the UAlbertaBot project (all projects will be built)
+  4. The Compiled client .exe will go to the `UAlbertaBot/bin` directory
 
 ### How to Run
 
 1. Install [Starcraft: Broodwar](https://us.battle.net/shop/en/product/starcraft) and [upgrade it to version 1.16.1](http://ftp.blizzard.com/pub/broodwar/patches/PC/BW-1161.exe)
 2. Install BWAPI from the link above. 
 3. Ensure `Chaoslauncher.exe` and `Starcraft.exe` are set up to run as Administrator. Right click the .exe file, select `Properties` > `Compatibility` > check `Run as Administrator`
-4. Run `Chaoslauncher.exe` (comes with BWAPI) 
-5. Modify Chaoslauncher's BWAPI config to point to the compiled `UAlbertaBot.dll`
-  * In Chaoslauncher click the `BWAPI XXX Injector [RELEASE]` option and make sure that it is checked
-  * Click the `Config` button near the bottom
-  * Edit the `ai` parameter to point to your `path/to/UAlbertaBot.dll`
-  * Make sure to save the text file after editing
-6. Edit the [UAlbertaBot configuration file](UAlbertaBot-Configuration-File) to your liking
-7. Run StarCraft using Chaoslauncher
-8. To test the bot, start a game using `Single Player` > `Expansion` > `Play Custom`, select any standard multiplayer map and use `Melee` settings to start. Note: The bot will not work with more than one opponent or in the single player campaign. Make sure to set the bot race to Protoss if you are using the default configuration.
-
-Note: If when you run UAlbertaBot it seems to be hanging, this means BWTA is parsing the map file for the first time. Please leave a minute or two to finish its analysis. This will only happen one time per map, as BWTA will save the data locally on disk after it finishes.
-
-If you run into any issues while running the bot, please check the [Common Issues and Solutions](Common-Issues-and-Solutions) page for help.
+4. Run `Chaoslauncher.exe` (from the Chaoslauncher folder of BWAPI) 
+5. Edit the [UAlbertaBot configuration file](UAlbertaBot-Configuration-File) to your liking
+6. Ensure that the "BWAPI 4.4.0 Injector Release" option is checked
+7. Run `UAlbertaBot.exe` either from VS or by double-clicking the .exe file, it will wait for StarCraft to start
+8. Click "Start" in Chaoslauncher to run StarCraft, UAlbertaBot will connect when the game starts
+9. To test the bot, start a game using `Single Player` > `Expansion` > `Play Custom`, select any standard multiplayer map and use `Melee` settings to start. Note: The bot will not work with more than one opponent or in the single player campaign. Make sure to set the bot race to Protoss if you are using the default configuration. You can edit the BWAPI.ini file to choose these for you using AUTO_MENU if you wish
 
 ### How to Debug
 
-Debugging errors in a BWAPI bot can be very challenging. Luckily you can make use of Visual Studio's debugger to set break points and step through your code when errors occur. To debug UAlbertaBot:
+Debugging errors in a BWAPI bot can be very challenging. Luckily you can make use of Visual Studio's debugger to set break points and step through your code when errors occur. To debug UAlbertaBot simply compile and run the bot in `Debug` mode from visual studio, and the debugger will automatically be attached. You can set breakpoints in VS.
 
-1. Follow the above `How to Compile` instructions but select `Debug` instead of `Release`
-2. The debug version of UAlbertaBot will go to `UAlbertaBot\bin\UAlbertaBot_d.dll`
-3. Follow the above 'How to Run` instructions with the following modifications
-  * In Chaoslauncher click the `BWAPI 4.1.2 Injector [DEBUG]` option and make sure that it is checked. Also make sure that the `[RELEASE]` option is unchecked
-  * Click the `Config` button near the bottom
-  * Edit the `ai_dbg` parameter to point to your `path/to/UAlbertaBot_d.dll`
-  * Edit the `pause_dbg` parameter to `ON`. This will pause Starcraft at the menu until it detects that you have correctly attached the Visual Studio Debugger to the Starcraft process
-  * Open the UAlbertaBot project as Administrator
-  * Under the `Debug` menu click `Attach to Process...` while Starcraft is running
-  * Select `Starcraft.exe` and click the `Attach` button. This may take a minute the first time you do it as it is loading all the debug symbols
-  * If you chose `auto_menu` in the BWAPI configuration, Starcraft will detect that the debugger is attached and start the game. If you are not using `auto_menu` you can now start the game normally
-  * The debugger is now attached, you should see a red `Stop` button in Visual Studio. You can now create break points by clicking to the left of the line number in the text editor (a red dot should appear)
   
