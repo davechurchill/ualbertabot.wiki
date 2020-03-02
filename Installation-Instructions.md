@@ -26,7 +26,7 @@ UAlbertaBot is currently being maintained using Visual Studio 2019, which is req
   3. Connecting to battle.net or running any game patcher after this step will break the install, and you'll need to re-install Starcraft from scratch
 
 **Install BWAPI**
-  1. Make sure you install BWAPI to a directory without any spaces in its name. This is due to the use of Windows Environment Variables in the UAB project which do not like spaces. I highly recommend `c:\libraries\BWAPI_440' as the directory to install BWAPI 4.4.0
+  1. Make sure you install BWAPI to a directory without any spaces in its name. This is due to the use of Windows Environment Variables in the UAB project which do not like spaces. I highly recommend `c:\libraries\BWAPI_440` as the directory to install BWAPI 4.4.0
   2. Either use the BWAPI .exe installer, or extract the .7z file to the install directory
   3. Copy the files from BWAPI's StarCraft folder into your StarCraft install directory
   4. Copy the files from BWAPI's Windows folder into your `c:\Windows` directory, or StarCraft directory
