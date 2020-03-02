@@ -75,9 +75,9 @@ Note: By default, the bot executable `UAlbertaBot.exe` is compiled and placed in
 Once you have everything up and running the first time, I recommend the following workflow:
 
 1. Keep Chaoslauncher open while developing, there is no reason to close it
-2. Edit the `BWAPI.ini` file to AUTO_MENU so that you don't have to select Starcraft settings each time the game is run
+2. Edit the `BWAPI.ini` file to `AUTO_MENU` on so that you don't have to select Starcraft settings each time the game is run (see below)
 3. After you change the code in VS, simply run the bot by clicking the `Local Windows Debugger` button next to the green arrow in VS, and then click 'Start' in Chaoslauncher. This will first run UAlbertaBot, and then launch Starcraft
-4. FInally, both Starcraft and UAB need to be shut down before you can compile the bot again. You can do this by just closing the Starcraft window, which will automatically stop the `UAlbertaBot.exe` process.
+4. Finally, both Starcraft and UAB need to be shut down before you can compile the bot again. You can do this by just closing the Starcraft window, which will automatically stop the `UAlbertaBot.exe` process.
 
 Dev Note: Manually navigating the Starcraft menus becomes very tedious when developing the bot and having to run it multiple times. You can configure the `BWAPI.ini` file to use the `AUTO_MENU` feature, which will use your input settings to automatically select which map and race to play for you. I recommend getting this to work before starting bot development. To edit the `BWAPI.ini` file, first select `BWAPI 4.4.0 Injector [RELEASE]` inside Chaoslauncher and then click the `Config` button on the right. This will open the `Starcraft/bwapi-data/BWAPI.ini` file in notepad.
 
