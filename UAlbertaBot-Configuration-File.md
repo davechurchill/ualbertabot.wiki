@@ -1,6 +1,6 @@
 ### UAlbertaBot Configuration File
 
-A sample UAlbertaBot Configuration File can be seen here: [Sample Configuration File] (https://github.com/davechurchill/ualbertabot/blob/master/UAlbertaBot/UAlbertaBot_Config.txt)
+A sample UAlbertaBot Configuration File can be seen here: [Sample Configuration File] (https://github.com/davechurchill/ualbertabot/blob/master/UAlbertaBot/bin/UAlbertaBot_Config.txt)
 
 Most of the parameters in the configuration file are self explanatory. Some notes:
 
