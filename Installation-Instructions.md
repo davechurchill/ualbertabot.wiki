@@ -31,20 +31,20 @@ UAlbertaBot is currently being maintained using Visual Studio 2019, which is req
 
 **Install BWAPI**
   1. Make sure you install BWAPI to a directory without any spaces in its name. This is due to the use of Windows Environment Variables in the UAB project which do not like spaces. I highly recommend `c:\libraries\BWAPI_440` as the directory to install BWAPI 4.4.0
-  2. Either use the BWAPI .exe installer, or extract the .7z file to the install directory
+  2. Either use the BWAPI exe installer, or extract the .7z file to the install directory
   3. Copy the files from BWAPI's StarCraft folder into your StarCraft install directory
   4. Copy the files from BWAPI's Windows folder into your `c:\Windows` directory, or StarCraft directory
 
 **Windows Environment Variable**
   1. The UAlbertaBot visual studio project makes use of a Windows Environment Variable to find the location of the BWAPI library files. This is done in so that the project can be compiled on any system without any changes to the project file itself.
-  2. Create a Windows Environment variable called `BWAPI_DIR`. The value of this variable should be the BWAPI install directory full path (ex: `c:\libraries\BWAPI_440`)
-  3. Open Start menu, type `env` and the option to edit environment variables appears
+  2. Open Start menu, type `env` and the option to edit environment variables appears
+  3. Create a Windows Environment variable called `BWAPI_DIR`. The value of this variable should be the BWAPI install directory full path (ex: `c:\libraries\BWAPI_440`)
   
 ## Step 2: Compile BWAPI and UAlbertaBot
 
 **Compile BWAPI 4.4.0**
    1. Open the `BWAPI_DIR/ExampleProjects.sln` VS solution file in VS2019
-   2. Right click each project in the solution, choose 'General', and change 'Platform Toolset' to VS2019 (v142). This step is necessary because the BWAPI project was created using VS2017
+   2. Right click the `BWAPILIB` and `BWAPIClient` projects, choose 'General', and change 'Platform Toolset' to VS2019 (v142). This step is necessary because the BWAPI project was created using VS2017
    3. Right click and Compile the `BWAPILIB` and `BWAPIClient` projects. This will produce the required LIB files that UAlbertaBot will link against
    4. Complete steps 3 and 4 for both `Release` and `Debug` versions (select version in the top toolbar)
    5. If done correctly, this should create two folders inside the BWAPI install directory: `Release` and `Debug`. Each of these folders should now contain `BWAPILIB.lib` and `BWAPIClient.lib`, which will be linked by the UAlbertaBot project in the next step via the Environment Variable value
