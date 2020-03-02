@@ -62,9 +62,11 @@ UAlbertaBot is currently being maintained using Visual Studio 2019, which is req
 4. Ensure that the `BWAPI 4.4.0 Injector Release` option is checked in Chaoslauncher
 5. Run `UAlbertaBot` one of two ways: 1) run from VS (by clicking `Local Windows Debugger` above), or 2) by running the `\bin\UAlbertaBot.exe` file manually. 
 6. The bot should now be running in its own console window, printing `Game table mapping not found.` every second. This will continue until Starcraft is run with BWAPI, at which point the bot will automatically connect to Starcraft and run
-6. Click "Start" in Chaoslauncher to run StarCraft, UAlbertaBot will connect when the game starts
-7. The first time you do step 6, Chaoslauncher may complain that it doesn't know where Starcraft is installed. Click the `Settings` tab on top of the window and edit the `Installpath` directory.
-8. Inside StarCraft, start a game using `Single Player` > `Expansion` > `Play Custom`, select any standard multiplayer map and use `Melee` settings to start. Note: The bot will not work with more than one opponent or in the single player campaign. You can edit the BWAPI.ini file to choose these for you using AUTO_MENU if you wish
+7. Click "Start" in Chaoslauncher to run StarCraft, UAlbertaBot will connect when the game starts
+8. The first time you do step 7, Chaoslauncher may complain that it doesn't know where Starcraft is installed. Click the `Settings` tab on top of the window and edit the `Installpath` directory.
+9. Inside StarCraft, start a game using `Single Player` > `Expansion` > `Play Custom`, select any standard multiplayer map and use `Melee` settings to start. Note: The bot will not work with more than one opponent or in the single player campaign. You can edit the BWAPI.ini file to choose these for you using AUTO_MENU if you wish
+
+Note: By default, the bot executable is compiled and placed in the `bin` directory of the UAlbertaBot project. This file can actually be run from anywhere on your system, however it must be in the same directory as the bot's configuration file `UAlbertaBot_Config.txt` which by default is also in the `bin` directory.
 
 ## Step 4. Development Cycle
 
