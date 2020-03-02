@@ -1,10 +1,6 @@
-### UAlbertaBot Installation & Tutorial Video
+### UAlbertaBot Installation 
 
 Here you will find step-by-step instructions to install and use UAlbertaBot
-
-### Download
-
-* To download the source code, simply clone the repo, or download it as a .zip file
 
 ### Step 1: Install Prerequisites
 
