@@ -1,14 +1,10 @@
 ### UAlbertaBot Installation & Tutorial Video
 
-Note: The below video is deprecated for install instructions - but still shows how to use the bot, so I'm leaving it up
-
-Click the image below to watch the [installation & tutorial video](https://www.youtube.com/watch?v=lSmkDjFm3Tw). The video covers every step of the process after installing Starcraft and Visual Studio.
-
-[![](http://img.youtube.com/vi/lSmkDjFm3Tw/maxresdefault.jpg)](http://www.youtube.com/watch?v=lSmkDjFm3Tw)
+Here you will find step-by-step instructions to install and use UAlbertaBot
 
 ### Download
 
-* To download the source code, simply clone the repo to your machine
+* To download the source code, simply clone the repo, or download it as a .zip file
 
 ### Prerequisites
 
@@ -18,14 +14,14 @@ List of Prerequisites for Bot Compiling:
   * [Visual Studio 2019](https://visualstudio.microsoft.com/vs/)
   * [BWAPI 4.4.0](https://github.com/bwapi/bwapi/releases/tag/v4.4.0)
 
-**Note**: Install BWAPI **after** you have installed and patched Starcraft to version 1.16.1. The BWAPI installer copies files to the Starcraft directory which are required to run BWAPI bots, and this will not be performed if you install it first.
+**Note**: Install BWAPI **after** you have installed and patched Starcraft to version 1.16.1. The BWAPI installer copies files to the Starcraft directory which are required to run BWAPI bots, and this will not be performed if you install it first. You can also download the BWAPI zip file, and extract the files manually.
 
 **Note**: I recommend installing BWAPI to a directory without spaces in the directory name. This is due to a Visual Studio error when including libraries from directories with spaces which come from windows environment variables. Please change the default BWAPI install location from `Program Files` to a folder that does contain any spaces. For ease of use I recommend creating a folder on your drive called `c:\libraries\` and installing BWAPI to that location.
 
 The UAlbertaBot project files use Windows Environment Variables to point to its required BWAPI libraries. You must edit your windows environment variables to point to the installation directories chosen for those libraries.
 
 List of Required Windows System Environment Variables:
-* `BWAPI_DIR` - BWAPI installation root directory
+* `BWAPI_DIR` - BWAPI installation root directory (example: c:\libraries\BWAPI_440)
 
 How to edit Windows environment variables
 
