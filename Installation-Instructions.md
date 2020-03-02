@@ -10,9 +10,10 @@ UAlbertaBot is currently being maintained using Visual Studio 2019, which is req
   * [Visual Studio 2019](https://visualstudio.microsoft.com/vs/)
   * [UAlbertaBot](https://github.com/davechurchill/ualbertabot) 
     * Source Code - Clone this repo or download it as a .zip file
-  * [StarCraft: Broodwar (v 1.16.1)](http://ftp.blizzard.com/pub/broodwar/patches/PC/BW-1161.exe) 
+  * [Starcraft: Broodwar](http://files.theabyss.ru/sc/starcraft.zip)
     * Use this link to install SC, NOT the Blizzard launcher
-    * DO NOT UPGRADE past v 1.16.1 or it won't work
+  * [StarCraft: Broodwar (v 1.16.1) Patch](http://ftp.blizzard.com/pub/broodwar/patches/PC/BW-1161.exe) 
+    * Versions above or below v1.16.1 won't work
   * [BWAPI 4.4.0](https://github.com/bwapi/bwapi/releases/tag/v4.4.0) 
     * Download this latest stable Release, do not clone the github repo
 
