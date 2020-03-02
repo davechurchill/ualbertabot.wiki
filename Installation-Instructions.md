@@ -8,6 +8,7 @@ UAlbertaBot is currently being maintained using Visual Studio 2019, which is req
 
 **List of Prerequisites for Bot Compiling:**
   * [Visual Studio 2019](https://visualstudio.microsoft.com/vs/)
+    * Only the C++ related packages are required to compile the bot
   * [UAlbertaBot](https://github.com/davechurchill/ualbertabot) 
     * Source Code - clone this repo or download it as a .zip file
     * I recommend a short directory with no spaces, such as `c:\libraries\ualbertabot`
@@ -43,7 +44,7 @@ UAlbertaBot is currently being maintained using Visual Studio 2019, which is req
 **Compile BWAPI 4.4.0**
    1. Download and install or extract BWAPI to a folder with no spaces in its name
    2. Open the `ExampleProjects.sln` VS solution file in VS2019
-   3. Right click each project in the solution, choose 'General', and change 'Platform Toolset' to VS2019 (v142)
+   3. Right click each project in the solution, choose 'General', and change 'Platform Toolset' to VS2019 (v142). This step is necessary because the BWAPI project was created using VS2017
    4. Right click and Compile the BWAPILIB and BWAPIClient projects. This will produce the required LIB files that UAlbertaBot will link against
    5. Complete steps 3 and 4 for both `Release` and `Debug` versions (select left of Win32 in VS)
 
