@@ -10,10 +10,9 @@ UAlbertaBot is currently being maintained using Visual Studio 2019, which is req
   * [Visual Studio 2019](https://visualstudio.microsoft.com/vs/)
   * [UAlbertaBot](https://github.com/davechurchill/ualbertabot) 
     * Source Code - Clone this repo or download it as a .zip file
-  * [Starcraft: Broodwar](http://files.theabyss.ru/sc/starcraft.zip)
+  * [Starcraft: Broodwar](http://www.cs.mun.ca/~dchurchill/starcraftaicomp/game/Starcraft_1161.zip)
     * Use this link to install SC, NOT the Blizzard launcher
-  * [StarCraft: Broodwar (v 1.16.1) Patch](http://ftp.blizzard.com/pub/broodwar/patches/PC/BW-1161.exe) 
-    * Versions above or below v1.16.1 won't work
+    * Just unzip this file into `c:\Games\Starcraft` no installation required
   * [BWAPI 4.4.0](https://github.com/bwapi/bwapi/releases/tag/v4.4.0) 
     * Download this latest stable Release, do not clone the github repo
 
@@ -59,7 +58,8 @@ UAlbertaBot is currently being maintained using Visual Studio 2019, which is req
 4. Ensure that the `BWAPI 4.4.0 Injector Release` option is checked in Chaoslauncher
 5. Run `UAlbertaBot.exe` either from VS or by double-clicking the .exe file, it will wait for StarCraft to start
 6. Click "Start" in Chaoslauncher to run StarCraft, UAlbertaBot will connect when the game starts
-7. Inside StarCraft, start a game using `Single Player` > `Expansion` > `Play Custom`, select any standard multiplayer map and use `Melee` settings to start. Note: The bot will not work with more than one opponent or in the single player campaign. You can edit the BWAPI.ini file to choose these for you using AUTO_MENU if you wish
+7. The first time you do step 6, Chaoslauncher may complain that it doesn't know where Starcraft is installed. Click the `Settings` tab on top of the window and edit the `Installpath` directory on the right.
+8. Inside StarCraft, start a game using `Single Player` > `Expansion` > `Play Custom`, select any standard multiplayer map and use `Melee` settings to start. Note: The bot will not work with more than one opponent or in the single player campaign. You can edit the BWAPI.ini file to choose these for you using AUTO_MENU if you wish
 
 ## Step 4. Development Cycle
 
