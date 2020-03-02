@@ -62,7 +62,7 @@ UAlbertaBot is currently being maintained using Visual Studio 2019, which is req
 4. Ensure that the `BWAPI 4.4.0 Injector Release` option is checked in Chaoslauncher
 5. Run `UAlbertaBot` one of two ways: 1) run from VS (by clicking `Local Windows Debugger` above), or 2) by running the `\bin\UAlbertaBot.exe` file manually. 
 6. The bot should now be running in its own console window, printing `Game table mapping not found.` every second. This will continue until Starcraft is run with BWAPI, at which point the bot will automatically connect to Starcraft and run
-7. Click "Start" in Chaoslauncher to run StarCraft, UAlbertaBot will connect when the game starts
+7. Click `Start` in Chaoslauncher to run StarCraft, UAlbertaBot will connect when the game starts
 8. The first time you do step 7, Chaoslauncher may complain that it doesn't know where Starcraft is installed. Click the `Settings` tab on top of the window and edit the `Installpath` directory.
 9. Inside StarCraft, start a game using `Single Player` > `Expansion` > `Play Custom`, select any standard multiplayer map and use `Melee` settings to start. Note: The bot will not work with more than one opponent or in the single player campaign. You can edit the BWAPI.ini file to choose these for you using AUTO_MENU if you wish
 
@@ -75,7 +75,7 @@ Once you have everything up and running the first time, I recommend the followin
 1. Keep Chaoslauncher open while developing, there is no reason to close it
 2. Edit the `BWAPI.ini` file to AUTO_MENU so that you don't have to select Starcraft settings each time the game is run
 3. After you change the code in VS, simply run the bot by clicking the `Local Windows Debugger` button next to the green arrow in VS, and then click 'Start' in Chaoslauncher. This will first run UAlbertaBot, and then launch Starcraft
-4. Both Starcraft and UAB need to be shut down, you can do this by just closing the Starcraft window, which will automatically stop the UAlbertaBot exe
+4. FInally, both Starcraft and UAB need to be shut down before you can compile the bot again. You can do this by just closing the Starcraft window, which will automatically stop the `UAlbertaBot.exe` process.
 
 ### How to Debug
 
