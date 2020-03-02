@@ -8,9 +8,12 @@ UAlbertaBot is currently being maintained using Visual Studio 2019, which is req
 
 **List of Prerequisites for Bot Compiling:**
   * [Visual Studio 2019](https://visualstudio.microsoft.com/vs/)
-  * [UAlbertaBot](https://github.com/davechurchill/ualbertabot) Source Code (this repo)
-  * [StarCraft: Broodwar (v 1.16.1)](http://ftp.blizzard.com/pub/broodwar/patches/PC/BW-1161.exe) (Use this link to install SC, NOT Blizzard launcher)
+  * [UAlbertaBot](https://github.com/davechurchill/ualbertabot) 
+    * Source Code - Clone this repo or download it as a .zip file
+  * [StarCraft: Broodwar (v 1.16.1)](http://ftp.blizzard.com/pub/broodwar/patches/PC/BW-1161.exe) 
+    * Use this link to install SC, NOT the Blizzard launcher
   * [BWAPI 4.4.0](https://github.com/bwapi/bwapi/releases/tag/v4.4.0) 
+    * Download this latest stable Release, do not clone the github repo
 
 **Install Visual Studio**
   1. Install Visual Studio 2019 from the Microsoft website, which may take several minutes
