@@ -69,7 +69,7 @@ UAlbertaBot is currently being maintained using Visual Studio 2019, which is req
 
 Note: By default, the bot executable `UAlbertaBot.exe` is compiled and placed in the `bin` directory of the UAlbertaBot project. This file can actually be run from anywhere on your system, however it must be in the same directory as the bot's configuration file `UAlbertaBot_Config.txt` which by default is also in the `bin` directory.
 
-Note: Step 9 becomes very tedious when developing the bot and having to run it multiple times. You can configure the `BWAPI.ini` file to use the `AUTO_MENU` feature, which will use your input settings to automatically select which map and race to play for you. I recommend getting this to work before starting bot development.
+Note: Step 9 becomes very tedious when developing the bot and having to run it multiple times. You can configure the `BWAPI.ini` file to use the `AUTO_MENU` feature, which will use your input settings to automatically select which map and race to play for you. I recommend getting this to work before starting bot development. To edit the `BWAPI.ini` file, first select `BWAPI 4.4.0 Injector [RELEASE]` inside Chaoslauncher and then click the `Config` button on the right. This will open the `Starcraft/bwapi-data/BWAPI.ini` file in notepad.
 
 ## Step 4. Development Cycle
 
