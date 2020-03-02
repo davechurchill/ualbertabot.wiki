@@ -13,8 +13,8 @@ UAlbertaBot is currently being maintained using Visual Studio 2019, which is req
   * [BWAPI 4.4.0](https://github.com/bwapi/bwapi/releases/tag/v4.4.0) 
 
 
-* Install Visual Studio 2019 from the Microsoft website, which may take several minutes
-* Install StarCraft: Broodwar version 1.16.1 (this is the only version that will work)
+# Install Visual Studio 2019 from the Microsoft website, which may take several minutes
+# Install StarCraft: Broodwar version 1.16.1 (this is the only version that will work)
   * Connecting to battle.net or running any game patcher after this step will break the install, and you'll need to re-install Starcraft from scratch
 * Install BWAPI
   1. Make sure you install BWAPI to a directory without any spaces in its name. This is due to the use of Windows Environment Variables in the UAB project which do not like spaces. I highly recommend `c:\libraries\BWAPI_440' as the directory to install BWAPI 4.4.0
