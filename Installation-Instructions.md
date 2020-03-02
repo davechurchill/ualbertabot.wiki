@@ -44,7 +44,7 @@ UAlbertaBot is currently being maintained using Visual Studio 2019, which is req
 
 **Compile BWAPI 4.4.0**
    1. Open the `BWAPI_DIR/ExampleProjects.sln` VS solution file in VS2019
-   2. Right click the `BWAPILIB` and `BWAPIClient` projects, choose `General` on the left side menu, and change 'Platform Toolset` in the right menu to VS2019 (v142). Be sure to do this for both `Release` and `Debug` Configuration, which are selected in the top-left corner. This step is necessary because the BWAPI project was originally created using VS2017. 
+   2. For each of the `BWAPILIB` and `BWAPIClient` projects: Right click on the project, choose `General` on the left side menu, and change 'Platform Toolset` in the right menu to VS2019 (v142). Be sure to do this for both `Release` and `Debug` Configuration, which are selected in the top-left corner. This step is necessary because the BWAPI project was originally created using VS2017. 
    3. Right click and `Build` the `BWAPILIB` and `BWAPIClient` projects. This will produce the required LIB files that UAlbertaBot will link against. Be sure to build in both `Release` and `Debug` mode, selected in the toolbar above.
    4. If done correctly, this should create two folders inside the BWAPI install directory: `Release` and `Debug`. Each of these folders should now contain `BWAPILIB.lib` and `BWAPIClient.lib`, which will be linked by the UAlbertaBot project in the next step via the Environment Variable value
 
