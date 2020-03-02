@@ -45,7 +45,7 @@ UAlbertaBot is currently being maintained using Visual Studio 2019, which is req
 **Compile BWAPI 4.4.0**
    1. Open the `BWAPI_DIR/ExampleProjects.sln` VS solution file in VS2019
    2. Right click each project in the solution, choose 'General', and change 'Platform Toolset' to VS2019 (v142). This step is necessary because the BWAPI project was created using VS2017
-   3. Right click and Compile the BWAPILIB and BWAPIClient projects. This will produce the required LIB files that UAlbertaBot will link against
+   3. Right click and Compile the `BWAPILIB` and `BWAPIClient` projects. This will produce the required LIB files that UAlbertaBot will link against
    4. Complete steps 3 and 4 for both `Release` and `Debug` versions (select version in the top toolbar)
    5. If done correctly, this should create two folders inside the BWAPI install directory: `Release` and `Debug`. Each of these folders should now contain `BWAPILIB.lib` and `BWAPIClient.lib`, which will be linked by the UAlbertaBot project in the next step via the Environment Variable value
 
@@ -55,11 +55,11 @@ UAlbertaBot is currently being maintained using Visual Studio 2019, which is req
   3. Build the `UAlbertaBot` project (all projects will be built)
   4. The compiled `UAlbertaBot.exe` will go to the `UAlbertaBot/bin` directory
 
-## Step 3: Run UAlbertaBot and StarCraft
+## Step 3: Run UAlbertaBot and Starcraft
 
 1. Ensure `Chaoslauncher.exe` and `Starcraft.exe` are set up to run as Administrator. Right click the .exe file, select `Properties` > `Compatibility` > check `Run as Administrator`
 2. Run `Chaoslauncher.exe` (from the Chaoslauncher folder of BWAPI) 
-3. Edit the [UAlbertaBot configuration file](UAlbertaBot-Configuration-File) to your liking
+3. Edit the [UAlbertaBot configuration file](UAlbertaBot-Configuration-File) to your liking. By default, the config file is located at `bin/UAlbertaBot_Config.txt`. This file must be in the same directory as `UAlbertaBot.exe`
 4. Ensure that the `BWAPI 4.4.0 Injector Release` option is checked in Chaoslauncher
 5. Run `UAlbertaBot` one of two ways: 1) run from VS (by clicking `Local Windows Debugger` above), or 2) by running the `\bin\UAlbertaBot.exe` file manually. 
 6. The bot should now be running in its own console window, printing `Game table mapping not found.` every second. This will continue until Starcraft is run with BWAPI, at which point the bot will automatically connect to Starcraft and run
