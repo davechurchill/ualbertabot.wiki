@@ -60,7 +60,7 @@ UAlbertaBot is currently being maintained using Visual Studio 2019, which is req
 2. Run `Chaoslauncher.exe` (from the Chaoslauncher folder of BWAPI) 
 3. Edit the [UAlbertaBot configuration file](UAlbertaBot-Configuration-File) to your liking
 4. Ensure that the `BWAPI 4.4.0 Injector Release` option is checked in Chaoslauncher
-5. Run `UAlbertaBot` either from VS (by clicking the Local Windows Debugger button next to the green play arrow, or by double-clicking the `\bin\UAlbertaBot.exe` file. 
+5. Run `UAlbertaBot` one of two ways: 1) run from VS (by clicking `Local Windows Debugger` above), or 2) by running the `\bin\UAlbertaBot.exe` file manually. 
 6. The bot should now be running in its own console window, printing `Game table mapping not found.` every second. This will continue until Starcraft is run with BWAPI, at which point the bot will automatically connect to Starcraft and run
 6. Click "Start" in Chaoslauncher to run StarCraft, UAlbertaBot will connect when the game starts
 7. The first time you do step 6, Chaoslauncher may complain that it doesn't know where Starcraft is installed. Click the `Settings` tab on top of the window and edit the `Installpath` directory.
