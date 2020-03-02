@@ -2,7 +2,7 @@
 
 Here you will find step-by-step instructions to install and use UAlbertaBot
 
-### Step 1: Install Prerequisites
+## Step 1: Install Prerequisites
 
 UAlbertaBot is currently being maintained using Visual Studio 2019, which is required to open the project file and build the source code. Only use the exact versions of everything listed below.
 
@@ -30,7 +30,7 @@ UAlbertaBot is currently being maintained using Visual Studio 2019, which is req
   1. Create a Windows Environment variable called `BWAPI_DIR` which points do the BWAPI install directory
   2. Open Start menu, type `env` and the option to edit environment variables appears
   
-### Step 2: Compile BWAPI and UAlbertaBot
+## Step 2: Compile BWAPI and UAlbertaBot
 
 **Compile BWAPI 4.4.0**
    1. Download and install or extract BWAPI to a folder with no spaces in its name
@@ -45,7 +45,7 @@ UAlbertaBot is currently being maintained using Visual Studio 2019, which is req
   3. Build the UAlbertaBot project (all projects will be built)
   4. The compiled UAlbertaBot.exe will go to the `UAlbertaBot/bin` directory
 
-### Step 3: Run UAlbertaBot and StarCraft
+## Step 3: Run UAlbertaBot and StarCraft
 
 1. Ensure `Chaoslauncher.exe` and `Starcraft.exe` are set up to run as Administrator. Right click the .exe file, select `Properties` > `Compatibility` > check `Run as Administrator`
 2. Run `Chaoslauncher.exe` (from the Chaoslauncher folder of BWAPI) 
