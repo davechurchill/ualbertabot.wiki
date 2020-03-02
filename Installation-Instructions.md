@@ -6,33 +6,28 @@ Here you will find step-by-step instructions to install and use UAlbertaBot
 
 * To download the source code, simply clone the repo, or download it as a .zip file
 
-### Prerequisites
+### Step 1: Install Prerequisites
 
 UAlbertaBot is currently being maintained using Visual Studio 2019, which is required to open the project file and build the source code. 
 
 List of Prerequisites for Bot Compiling:
   * [Visual Studio 2019](https://visualstudio.microsoft.com/vs/)
+  * [StarCraft: Broodwar (v 1.16.1)](http://ftp.blizzard.com/pub/broodwar/patches/PC/BW-1161.exe)
   * [BWAPI 4.4.0](https://github.com/bwapi/bwapi/releases/tag/v4.4.0)
 
-**Note**: Install BWAPI **after** you have installed and patched Starcraft to version 1.16.1. The BWAPI installer copies files to the Starcraft directory which are required to run BWAPI bots, and this will not be performed if you install it first. You can also download the BWAPI zip file, and extract the files manually.
+Follow these instructions in this order to ensure everything works properly
 
-**Note**: I recommend installing BWAPI to a directory without spaces in the directory name. This is due to a Visual Studio error when including libraries from directories with spaces which come from windows environment variables. Please change the default BWAPI install location from `Program Files` to a folder that does contain any spaces. For ease of use I recommend creating a folder on your drive called `c:\libraries\` and installing BWAPI to that location.
-
-The UAlbertaBot project files use Windows Environment Variables to point to its required BWAPI libraries. You must edit your windows environment variables to point to the installation directories chosen for those libraries.
-
-List of Required Windows System Environment Variables:
-* `BWAPI_DIR` - BWAPI installation root directory (example: c:\libraries\BWAPI_440)
-
-How to edit Windows environment variables
-
-1. Right click `My Computer` (`This PC` in Windows 10)
-2. Click `Properties`
-3. Click `Advanced System Settings`
-4. Click `Environment Variables`
-5. Click `New...`
-6. Define the `BWAPI_DIR` variable to be the BWAPI install directory
-
-### How to Compile
+1. Install Visual Studio 2019 from the Microsoft website, which may take several minutes
+2. Install StarCraft: Broodwar version 1.16.1 (this is the only version that will work)
+3. Install BWAPI
+  1. Make sure you install BWAPI to a directory without any spaces in its name. This is due to the use of Windows Environment Variables in the UAB project which do not like spaces. I highly recommend `c:\libraries\BWAPI_440' as the directory to install BWAPI 4.4.0
+  2. Either use the BWAPI .exe installer, or extract the .7z file to the install directory
+  3. Copy the files from BWAPI's StarCraft folder into your StarCraft install directory
+  4. Copy the files from BWAPI's Windows folder into your `c:\Windows` directory, or StarCraft directory
+4. Create a Windows Environment variable called `BWAPI_DIR` which points do the BWAPI install directory
+  1. Open Start menu, type `env` and the option to edit environment variables appears
+  
+### Step 2: Compile BWAPI and UAlbertaBot
 
 1. Compiling BWAPI 4.4.0
    1. Download and install or extract BWAPI to a folder with no spaces in its name
@@ -47,17 +42,15 @@ How to edit Windows environment variables
   3. Build the UAlbertaBot project (all projects will be built)
   4. The Compiled client .exe will go to the `UAlbertaBot/bin` directory
 
-### How to Run
+### Step 3: Run UAlbertaBot and StarCraft
 
-1. Install [Starcraft: Broodwar](https://us.battle.net/shop/en/product/starcraft) and [upgrade it to version 1.16.1](http://ftp.blizzard.com/pub/broodwar/patches/PC/BW-1161.exe)
-2. Install BWAPI from the link above. 
-3. Ensure `Chaoslauncher.exe` and `Starcraft.exe` are set up to run as Administrator. Right click the .exe file, select `Properties` > `Compatibility` > check `Run as Administrator`
-4. Run `Chaoslauncher.exe` (from the Chaoslauncher folder of BWAPI) 
-5. Edit the [UAlbertaBot configuration file](UAlbertaBot-Configuration-File) to your liking
-6. Ensure that the "BWAPI 4.4.0 Injector Release" option is checked
-7. Run `UAlbertaBot.exe` either from VS or by double-clicking the .exe file, it will wait for StarCraft to start
-8. Click "Start" in Chaoslauncher to run StarCraft, UAlbertaBot will connect when the game starts
-9. To test the bot, start a game using `Single Player` > `Expansion` > `Play Custom`, select any standard multiplayer map and use `Melee` settings to start. Note: The bot will not work with more than one opponent or in the single player campaign. Make sure to set the bot race to Protoss if you are using the default configuration. You can edit the BWAPI.ini file to choose these for you using AUTO_MENU if you wish
+1. Ensure `Chaoslauncher.exe` and `Starcraft.exe` are set up to run as Administrator. Right click the .exe file, select `Properties` > `Compatibility` > check `Run as Administrator`
+2. Run `Chaoslauncher.exe` (from the Chaoslauncher folder of BWAPI) 
+3. Edit the [UAlbertaBot configuration file](UAlbertaBot-Configuration-File) to your liking
+4. Ensure that the "BWAPI 4.4.0 Injector Release" option is checked
+5. Run `UAlbertaBot.exe` either from VS or by double-clicking the .exe file, it will wait for StarCraft to start
+6. Click "Start" in Chaoslauncher to run StarCraft, UAlbertaBot will connect when the game starts
+7. To test the bot, start a game using `Single Player` > `Expansion` > `Play Custom`, select any standard multiplayer map and use `Melee` settings to start. Note: The bot will not work with more than one opponent or in the single player campaign. Make sure to set the bot race to Protoss if you are using the default configuration. You can edit the BWAPI.ini file to choose these for you using AUTO_MENU if you wish
 
 ### How to Debug
 
