@@ -26,14 +26,13 @@ Follow these instructions in this order to ensure everything works properly
   
 ### Step 2: Compile BWAPI and UAlbertaBot
 
-1. Compiling BWAPI 4.4.0
+1. Compile BWAPI 4.4.0
    1. Download and install or extract BWAPI to a folder with no spaces in its name
    2. Open the `ExampleProjects.sln` VS solution file in VS2019
    3. Right click each project in the solution, choose 'General', and change 'Platform Toolset' to VS2019 (v142)
    4. Right click and Compile the BWAPILIB and BWAPIClient projects. This will produce the required LIB files that UAlbertaBot will link against
    5. Complete steps 3 and 4 for both `Release` and `Debug` versions (select left of Win32 in VS)
-
-2. Compiling UAlbertaBot
+2. Compile UAlbertaBot
   1. Open `UAlbertaBot/VisualStudio/UAlbertaBot.sln` in Visual Studio 2019
   2. Select `Release` or `Debug` mode 
   3. Build the UAlbertaBot project (all projects will be built)
