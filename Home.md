@@ -17,16 +17,6 @@ UAlbertaBot is a StarCraft:BroodWar playing bot written in C++ with [BWAPI: The 
 
 SparCraft is an open source StarCraft combat simulation package for Windows and Linux. It can be used to create standalone combat simulations or be imported into an existing BWAPI-based StarCraft bot to provide additional AI functionality. UAlbertaBot currently uses SparCraft for combat simulation and combat decision making. 
 
-  * [Introduction](SparCraft-Introduction)
-  * [How to Download, Compile & Run] (SparCraft-Installation-Instructions)
-    * [Compiling in Windows as part of a BWAPI StarCraft bot](SparCraft-Windows-Bot-Compilation)
-    * [Compiling in Windows as a standalone executable](SparCraft-Windows-Standalone-Compilation)
-    * [Compiling in Linux as a standalone executable](SparCraft-Linux-Standalone-Compilation)
-  * [Run Experiments Now - Standalone Windows Executable](SparCraft-Standalone-Executable)
-    * [Simulation Settings Instructions](SparCraft-Simulation-Settings)
-  * [Artificial Intelligence Methods in SparCraft](SparCraft-Artificial-Intelligence)
-  * [Simple SparCraft Coding Tutorial](SparCraft-Tutorial)
-
 Here is a video (click to play) of a sample SparCraft experiment playing for battles of size 32 vs. 32 units. The visualization is written in OpenGL and is included in the SparCraft download:
 
 [![](http://img.youtube.com/vi/Xpjp0sm2reE/maxresdefault.jpg)](http://www.youtube.com/watch?v=Xpjp0sm2reE)
