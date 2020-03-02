@@ -53,8 +53,8 @@ UAlbertaBot is currently being maintained using Visual Studio 2019, which is req
 **Compile UAlbertaBot**
   1. Open `UAlbertaBot/VisualStudio/UAlbertaBot.sln` in Visual Studio 2019
   2. Select `Release` or `Debug` mode 
-  3. Build the UAlbertaBot project (all projects will be built)
-  4. The compiled UAlbertaBot.exe will go to the `UAlbertaBot/bin` directory
+  3. Build the `UAlbertaBot` project (all projects will be built)
+  4. The compiled `UAlbertaBot.exe` will go to the `UAlbertaBot/bin` directory
 
 ## Step 3: Run UAlbertaBot and StarCraft
 
