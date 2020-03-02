@@ -54,7 +54,7 @@ UAlbertaBot is currently being maintained using Visual Studio 2019, which is req
   2. Select `Release` or `Debug` mode 
   3. Build the `UAlbertaBot` project (all projects will be built)
   4. The compiled `UAlbertaBot.exe` will go to the `UAlbertaBot/bin` directory
-  5. The `Debug` version will run much slower, because it keeps track of all variables while running for debugging purposes. If you want to run the bot as fast as possible, build and run the `Release` version.
+  5. The `Debug` version will run much slower, because it keeps track of all variables while running for debugging purposes. If you want to run the bot as fast as possible, build and run `Release`.
 
 ## Step 3: Run UAlbertaBot and Starcraft
 
