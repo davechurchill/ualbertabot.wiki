@@ -11,7 +11,7 @@ UAlbertaBot is currently being maintained using Visual Studio 2019, which is req
   * [UAlbertaBot](https://github.com/davechurchill/ualbertabot) 
     * Source Code - clone this repo or download it as a .zip file
     * I recommend a short directory with no spaces, such as `c:\libraries\ualbertabot`
-  * [Starcraft: Broodwar](http://www.cs.mun.ca/~dchurchill/starcraftaicomp/game/Starcraft_1161.zip) (version 1.16.1)
+  * [Starcraft: Broodwar](http://www.cs.mun.ca/~dchurchill/starcraftaicomp/files/Starcraft_1161.zip) (version 1.16.1)
     * Use this link to install SC, NOT the Blizzard launcher
     * Just unzip this file into `c:\Games\Starcraft` no installation required
     * Blizzard has given the AIIDE competition permission to re-host the Starcraft game files since the Remaster launch made it impossible to obtain via official means on their website
