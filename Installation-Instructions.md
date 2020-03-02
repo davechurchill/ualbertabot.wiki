@@ -58,7 +58,7 @@ UAlbertaBot is currently being maintained using Visual Studio 2019, which is req
 ## Step 3: Run UAlbertaBot and Starcraft
 
 1. Ensure `Chaoslauncher.exe` and `Starcraft.exe` are set up to run as Administrator. Right click the .exe file, select `Properties` > `Compatibility` > check `Run as Administrator`
-2. Run `Chaoslauncher.exe` (from the Chaoslauncher folder of BWAPI) 
+2. Run `BWAPI_DIR/Chaoslauncher/Chaoslauncher.exe` 
 3. Edit the [UAlbertaBot configuration file](UAlbertaBot-Configuration-File) to your liking. By default, the config file is located at `bin/UAlbertaBot_Config.txt`. This file must be in the same directory as `UAlbertaBot.exe`
 4. Ensure that the `BWAPI 4.4.0 Injector Release` option is checked in Chaoslauncher
 5. Run `UAlbertaBot` one of two ways: 1) run from VS (by clicking `Local Windows Debugger` above), or 2) by running the `bin/UAlbertaBot.exe` file via double-clicking it or running it from a console
