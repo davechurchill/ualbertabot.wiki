@@ -49,6 +49,15 @@ UAlbertaBot is currently being maintained using Visual Studio 2019, which is req
 6. Click "Start" in Chaoslauncher to run StarCraft, UAlbertaBot will connect when the game starts
 7. Inside StarCraft, start a game using `Single Player` > `Expansion` > `Play Custom`, select any standard multiplayer map and use `Melee` settings to start. Note: The bot will not work with more than one opponent or in the single player campaign. You can edit the BWAPI.ini file to choose these for you using AUTO_MENU if you wish
 
+## Step 4. Development Cycle
+
+Once you have everything up and running the first time, I recommend the following workflow:
+
+1. Keep Chaoslauncher open while developing, there is no reason to close it
+2. Edit the `BWAPI.ini` file to AUTO_MENU so that you don't have to select Starcraft settings each time the game is run
+3. After you change the code in VS, simply run the bot by clicking the `Local Windows Debugger` button next to the green arrow in VS, and then click 'Start' in Chaoslauncher. This will first run UAlbertaBot, and then launch Starcraft
+4. Both Starcraft and UAB need to be shut down, you can do this by just closing the Starcraft window, which will automatically stop the UAlbertaBot exe
+
 ### How to Debug
 
 Debugging errors in a BWAPI bot can be very challenging. Luckily you can make use of Visual Studio's debugger to set break points and step through your code when errors occur. To debug UAlbertaBot simply compile and run the bot in `Debug` mode from visual studio, and the debugger will automatically be attached. You can set breakpoints in VS.
