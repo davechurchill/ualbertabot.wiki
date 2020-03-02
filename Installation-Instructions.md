@@ -13,7 +13,7 @@ UAlbertaBot is currently being maintained using Visual Studio 2019, which is req
   * [Starcraft: Broodwar](http://www.cs.mun.ca/~dchurchill/starcraftaicomp/game/Starcraft_1161.zip)
     * Use this link to install SC, NOT the Blizzard launcher
     * Just unzip this file into `c:\Games\Starcraft` no installation required
-    * Blizzard has given us permission to re-host the game since Remaster made it impossible to obtain via official means on their website
+    * Blizzard has given the AIIDE competition permission to re-host the Starcraft game files since Remaster made it impossible to obtain via official means on their website
   * [BWAPI 4.4.0](https://github.com/bwapi/bwapi/releases/tag/v4.4.0) 
     * Download this latest stable Release, do not clone the github repo
 
