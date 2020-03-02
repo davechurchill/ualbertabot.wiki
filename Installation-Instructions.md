@@ -10,6 +10,7 @@ UAlbertaBot is currently being maintained using Visual Studio 2019, which is req
   * [Visual Studio 2019](https://visualstudio.microsoft.com/vs/)
   * [UAlbertaBot](https://github.com/davechurchill/ualbertabot) 
     * Source Code - Clone this repo or download it as a .zip file
+    * I recommend a short directory with no spaces, such as `c:\libraries\ualbertabot`
   * [Starcraft: Broodwar](http://www.cs.mun.ca/~dchurchill/starcraftaicomp/game/Starcraft_1161.zip)
     * Use this link to install SC, NOT the Blizzard launcher
     * Just unzip this file into `c:\Games\Starcraft` no installation required
