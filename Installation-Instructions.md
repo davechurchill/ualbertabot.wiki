@@ -44,7 +44,7 @@ UAlbertaBot is currently being maintained using Visual Studio 2019, which is req
 1. Ensure `Chaoslauncher.exe` and `Starcraft.exe` are set up to run as Administrator. Right click the .exe file, select `Properties` > `Compatibility` > check `Run as Administrator`
 2. Run `Chaoslauncher.exe` (from the Chaoslauncher folder of BWAPI) 
 3. Edit the [UAlbertaBot configuration file](UAlbertaBot-Configuration-File) to your liking
-4. Ensure that the "BWAPI 4.4.0 Injector Release" option is checked
+4. Ensure that the `BWAPI 4.4.0 Injector Release` option is checked in Chaoslauncher
 5. Run `UAlbertaBot.exe` either from VS or by double-clicking the .exe file, it will wait for StarCraft to start
 6. Click "Start" in Chaoslauncher to run StarCraft, UAlbertaBot will connect when the game starts
 7. To test the bot, start a game using `Single Player` > `Expansion` > `Play Custom`, select any standard multiplayer map and use `Melee` settings to start. Note: The bot will not work with more than one opponent or in the single player campaign. Make sure to set the bot race to Protoss if you are using the default configuration. You can edit the BWAPI.ini file to choose these for you using AUTO_MENU if you wish
