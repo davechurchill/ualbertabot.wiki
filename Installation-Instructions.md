@@ -14,7 +14,7 @@ UAlbertaBot is currently being maintained using Visual Studio 2019, which is req
     * I recommend a short directory with no spaces, such as `c:\libraries\ualbertabot`
   * [Starcraft: Broodwar](http://www.cs.mun.ca/~dchurchill/starcraftaicomp/files/Starcraft_1161.zip) (version 1.16.1)
     * Use this link to install SC, NOT the Blizzard launcher
-    * Just unzip this file into a folder such as `c:\Games\Starcraft` no installation required
+    * Just unzip this file into a folder such as `c:\Games\Starcraft` (no installation required)
     * Blizzard has given the AIIDE competition permission to re-host the Starcraft game files since the Remaster launch made it impossible to obtain via official means on their website
     * Do not attempt to run `StarCraft.exe` on its own, as it probably won't work. You will run the game via the `Chaoslauncher` program later, with instructions below
   * [BWAPI 4.4.0](https://github.com/bwapi/bwapi/releases/tag/v4.4.0) 
