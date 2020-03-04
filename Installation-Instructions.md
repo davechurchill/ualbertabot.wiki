@@ -18,7 +18,7 @@ UAlbertaBot is currently being maintained using Visual Studio 2019, which is req
     * Blizzard has given the AIIDE competition permission to re-host the Starcraft game files since the Remaster launch made it impossible to obtain via official means on their website
     * Do not attempt to run `StarCraft.exe` on its own, as it probably won't work. You will run the game via the `Chaoslauncher` program later, with instructions below
   * [BWAPI 4.4.0](https://github.com/bwapi/bwapi/releases/tag/v4.4.0) 
-    * Download this latest stable Release, do not clone the github repo
+    * Download 4.4.0 stable Release, do not clone the GitHub repo
 
 **Install Visual Studio**
   1. Install Visual Studio 2019 from the Microsoft website, which may take several minutes
