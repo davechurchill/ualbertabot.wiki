@@ -57,6 +57,8 @@ UAlbertaBot is currently being maintained using Visual Studio 2019, which is req
 
 ## Step 3: Run UAlbertaBot and Starcraft
 
+Note: In order to use a BWAPI-based bot with Starcraft, you must run Starcraft through the `Chaoslauncher` program that comes with BWAPI. Chaoslauncher injects the BWAPI .dll file into Starcraft so that it can communicate with your bot. The Chaoslauncher executable file is `Chaoslauncher.exe` and cab be found in `BWAPI_Dir/Chaoslauncher`
+
 1. Ensure `Chaoslauncher.exe` and `Starcraft.exe` are set up to run as Administrator. Right click the .exe file, select `Properties` > `Compatibility` > check `Run as Administrator`
 2. Run `BWAPI_DIR/Chaoslauncher/Chaoslauncher.exe` 
 3. Edit the [UAlbertaBot configuration file](UAlbertaBot-Configuration-File) to your liking. By default, the config file is located at `bin/UAlbertaBot_Config.txt`. This file must be in the same directory as `UAlbertaBot.exe`. Skip this step unless you are familiar with the bot and its configuration.
