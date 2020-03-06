@@ -2,7 +2,7 @@
 
 Strategies in UAlbertaBot are defined in the bot's configuration file. You define a strategy by giving it a name and declaring an opening build order. You then specify which strategy that the bot is currently using.
 
-All unit production in UAlbertaBot is handled by the `ProductionManager` class, which is a globally accessible singleton function. To access it from outside itself, call `Global::Production()`
+All unit production in UAlbertaBot is handled by the `ProductionManager` class, which is a globally accessible singleton class. To access it from outside itself, call `Global::Production()`
 
 `ProductionManager`'s constructor sets the opening build order that you specified in your strategy:
 
