@@ -1,3 +1,7 @@
+### WorkerManager
+
+All worker assignment is handled by the `WorkerManager` class, which is a globally accessible singleton class. It can be accessed by calling `Global::Workers()`
+
 ### Worker Jobs
 
 Workers in UAlbertaBot can have one of the following `WorkerJob` assignments:
