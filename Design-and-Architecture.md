@@ -77,12 +77,12 @@ UAlbertaBot was designed to have an intuitive hierarchical structure based on pr
 
 ### Global Communication
 
-There are a few cases of global communication in UAlberaBot, which are implemented via `Singleton` classes. Computationally expensive tasks such as path finding and strategy logic are performed inside these classes, and the results are then made globally available. These classes are:
-  * `InformationManager`
+There are a few cases of global communication in UAlberaBot, which are implemented via globally accessible `Singleton` classes. These classes contain information that would be desired in multiple parts of the bot, such as information about production, workers, strategy, or map details. To make them easy to access, they are all accessible via the `Global` class, found in [Global.h](https://github.com/davechurchill/ualbertabot/blob/master/UAlbertaBot/Source/Global.h).
+
+These classes are:
+  * `InformationManager` - `Global::Info()`
     * Computes and stores important information about units which each other manager may want access to (ie: determine if opponent has a detector)
-  * `MapTools`
+  * `MapTools` - `Global::Map()`
     * Performs ground-distance path finding and caches results for later retrieval
-  * `MapGrid` 
-    * Performs efficient nearest-neighbour calculations as well as stores information relating to when an area of the map was last visited
-  * `StrategyManager` 
+  * `StrategyManager` - `Global::Strategy()`
     * Makes decisions about build-order goals, when to expand, and other game policies
