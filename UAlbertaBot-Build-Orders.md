@@ -55,12 +55,12 @@ If `queueItem` is called, its priority level must be set manually by the user. I
 ### Example Build Order
 
 As an example, let's say we want to build the following items in order:
-  # Protoss Probe
-  # Protoss Probe
-  # Protoss Pylon
-  # Protoss Probe
-  # Protoss Gateway
-  # Protoss Zealot
+  1. Protoss Probe
+  2. Protoss Probe
+  3. Protoss Pylon
+  4. Protoss Probe
+  5. Protoss Gateway
+  6. Protoss Zealot
 
 You could insert each of these items into the `BuildOrderQueue` yourself from the `ProductionManager`, however a function already exists to do this job for you:
 
