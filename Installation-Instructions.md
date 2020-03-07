@@ -83,6 +83,8 @@ Once you have everything up and running the first time, I recommend the followin
 
 Dev Note: Manually navigating the Starcraft menus becomes very tedious when developing the bot and having to run it multiple times. You can configure the `BWAPI.ini` file to use the `AUTO_MENU` feature, which will use your input settings to automatically select which map and race to play for you. I recommend getting this to work before starting bot development. To edit the `BWAPI.ini` file, first select `BWAPI 4.4.0 Injector [RELEASE]` inside Chaoslauncher and then click the `Config` button on the right. This will open the `Starcraft/bwapi-data/BWAPI.ini` file in notepad.
 
+Full details on the BWAPI config file [available here](https://github.com/bwapi/bwapi/wiki/Configuration)
+
 ### How to Debug
 
 Debugging errors in a BWAPI bot can be very challenging. Luckily you can make use of Visual Studio's debugger to set break points and step through your code when errors occur. To debug UAlbertaBot simply compile and run the bot in `Debug` mode from visual studio, and the debugger will automatically be attached. You can set breakpoints in VS.
