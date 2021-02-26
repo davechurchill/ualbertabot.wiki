@@ -71,6 +71,9 @@ In order to use a BWAPI-based bot with Starcraft, you must run Starcraft through
 
 Note: By default, the bot executable `UAlbertaBot.exe` is compiled and placed in the `bin` directory of the UAlbertaBot project. This file can actually be run from anywhere on your system, however it must be in the same directory as the bot's configuration file `UAlbertaBot_Config.txt` which by default is also in the `bin` directory.
 
+## Step 3a. Starter Bot (Optional)
+
+There is a project within the UAlbertaBot Visual Studio Solution file called 'StarterBot'. This project can be used as a starting point if you are interested in developing a Starcraft AI bot from scratch. It contains some sample code on how to connect to the game and do some basic tasks like mine minerals and create your first building. The instructions on how to build this project are the same as the regular UAlbertaBot project.
 
 ## Step 4. Development Cycle
 
